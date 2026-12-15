@@ -7,7 +7,7 @@ version: 'v1.4-rc4.1-en-draft3'
 source_version: 'v1.4-rc4.1 (2026-12-15)'
 license: CC-BY-4.0
 license_scope: 'Original authorial discussion only; third-party quotations and materials excluded'
-publication_status: 'English candidate draft; pending author review and source and rights checks'
+publication_status: 'Public English candidate draft; further translation review and source and rights checks pending'
 tags: [AI Safety, Value Learning, Constitutional AI, Buddhist Ethics]
 ---
 
@@ -19,10 +19,10 @@ tags: [AI Safety, Value Learning, Constitutional AI, Buddhist Ethics]
 **Original date:** 2026-09-22  
 **Chinese revision date:** 2026-12-15  
 **English revision date:** 2026-12-15  
-**Version:** v1.4-rc4.1-en-draft3 (English candidate draft, pending author approval)  
+**Version:** v1.4-rc4.1-en-draft3 (Public English candidate draft)  
 **License:** The author's original discussion is licensed under CC BY 4.0 (see [LICENSE](LICENSE.md)); third-party materials are excluded.  
-**Publication status:** Candidate for public release, subject to author approval. Modern sources for which permission to reproduce full passages has not been confirmed are summarized and cited; full quotations are retained separately in the research archive.  
-**Translation note:** This English draft follows the Chinese [essay.md](essay.md), v1.4-rc4.1. English renderings of Chinese canonical passages are working translations prepared for this study, not quotations from existing English translations. The English terms follow the accompanying glossary, subject to author approval. Draft 3 includes a bilingual editorial review; added comparative notes are identified as such.
+**Publication status:** Public candidate draft; further translation review and source and rights checks remain pending. Modern sources for which permission to reproduce full passages has not been confirmed are summarized and cited; full quotations are retained separately in the research archive.  
+**Translation note:** This English draft follows the Chinese [essay.md](essay.md), v1.4-rc4. English renderings of Chinese canonical passages are working translations prepared for this study, not quotations from existing English translations. The English terms follow the accompanying glossary, subject to author approval. Draft 2 includes a bilingual editorial review; added comparative notes are identified as such.
 
 ## Abstract
 
@@ -125,11 +125,15 @@ The normative requirement in the passage is declared by the Buddha, not derived 
 
 The passage further explains the motivation of seeking happiness rather than suffering by stating that those who seek unsurpassed awakening also do so for happiness. T0829 explicitly states that the pursuit of awakening is also for the happiness of both oneself and others, providing an important reference for understanding the purpose of bodhisattvas' safeguarding this dharma. The happiness of awakening should not be directly equated with worldly sensual pleasure, nor should subjective suffering and happiness be taken as the sole standard for judging all wholesome and unwholesome conduct. This does not directly entail a technical objective for AI to maximize happiness or benefit.
 
-### 3.4 An Endogenous Ethical Account: Cherishing What Is One's Own, Then Reverent Adherence
+### 3.4 Experiences of Cherishing What Is One's Own, Reverent Adherence to the True Teaching, and an Endogenous Ethical Account
 
-T0828 first gives the examples of cherishing what is one's own and then describes sentient beings forming the intention to reverently follow the Tathāgata's true teaching and safeguard it diligently. This sequence concerns the examples and the formation of that intention; the Buddha has already declared the one dharma to be upheld before giving the examples. This study understands the teaching as not only telling practitioners how to act, but also providing reasons intelligible through their own experience. It calls this an “endogenous ethical account,” an analytical concept introduced by this study rather than an established Buddhist technical term. The teaching uses practitioners' existing experience as a basis for explaining the reasons for norms, guiding them to understand those reasons and develop willingness to uphold the teaching proactively. The norms are declared by the Buddha, while experiences of cherishing what is one's own provide the basis for the reasoning. “Endogenous” refers primarily to practitioners' understanding of the reasons for norms and the formation of willingness to uphold them; it does not mean that ethical norms arise entirely from individual preferences. The study thus considers the relationship among the examples, understanding the reasons for ethical conduct, reverent adherence to the true teaching, and diligent safeguarding. This is an analysis of the argumentative structure, not a psychological process, logical derivation procedure, or sequence of realization explicitly prescribed step by step in the sūtra.
+T0828 first declares the one dharma to be upheld, then presents examples of cherishing what is one's own, and subsequently describes sentient beings forming the intention to reverently follow the Tathāgata's true teaching and safeguard the dharma diligently. This study understands the teaching as not only specifying how practitioners should act but also providing reasons for ethical conduct that they can understand through their own experience.
 
-The narrative sequence does not demonstrate that all sentient beings already practice the same wholesome conduct before hearing the teaching, nor does it mean that the teaching merely confirms existing morality. Cherishing what is one's own, the Buddha's instruction, ethical understanding, and willingness to practice are related; external teaching and proactive observance should not be regarded as mutually exclusive.
+This study uses the term “endogenous ethical account” to describe this way of reasoning. It is an analytical concept introduced here, not an established Buddhist technical term. The norms are declared by the Buddha, while the experiences of cherishing what is one's own provide the basis for the reasoning. “Endogenous” refers here to the process by which practitioners understand the reasons for ethical conduct and develop their own willingness to uphold the teaching. It does not mean that ethical norms are generated by individual desires or preferences.
+
+On this basis, the study examines the relationship among the examples, understanding the reasons for ethical conduct, reverent adherence to the true teaching, and diligent safeguarding. This is an analysis of the structure of reasoning in the passage, not a psychological process, logical derivation procedure, or sequence of practice or realization explicitly prescribed step by step in the sūtra.
+
+The narrative sequence does not establish that all sentient beings already practice the same wholesome conduct before hearing the teaching, nor does it imply that the teaching merely confirms existing morality. Experiences of cherishing what is one's own, the Buddha's instruction, ethical understanding, and willingness to practice are interrelated. Following the Buddha's instruction and willingly putting it into practice are not mutually exclusive.
 
 ### 3.5 Safeguarding Day and Night
 
@@ -340,7 +344,7 @@ Fascicle 50, lecture T474, explanation associated with p. 1663 of the *Pixun Ji*
 
 The author's original discussion is licensed under CC BY 4.0. Third-party materials retain their respective applicable licenses, which are not changed by their inclusion in this study. A file containing CBETA materials should not be understood as a whole to be available for commercial use under CC BY 4.0.
 
-**CBETA materials and editions:** Source: Comprehensive Buddhist Electronic Text Archive Foundation (CBETA Foundation). The passages from T0828, T0829 and T0830 are identified as CBETA 2026.R3 on the basis of the researcher's supplied edition information; the CBETA release of the T1579 passages has not been independently established. Ancient canonical wording and modern electronic editorial contributions are distinct. This study cites the texts for noncommercial research. Applicable CBETA materials remain subject to the [official copyright declaration](https://cbeta.org/copyright) and relevant license. Taishō source notice: © Daizō Shuppan Co., Ltd. See [CBETA-NOTICE.md](CBETA-NOTICE.md) for a bilingual explanation of the five requirements, edition information and license boundaries. The official section 1 notice should also be included as required by CBETA.
+**CBETA materials and editions:** Source: Comprehensive Buddhist Electronic Text Archive Foundation (CBETA Foundation). The passages from T0828, T0829 and T0830 are identified as CBETA 2026.R3 on the basis of the researcher's supplied edition information; the CBETA release of the T1579 passages has not been independently established. Ancient canonical wording and modern electronic editorial contributions are distinct. This study cites the texts for noncommercial research. Applicable CBETA materials remain subject to the [official copyright declaration](https://cbeta.org/copyright) and relevant license. Taishō source notice: © Daizō Shuppan Co., Ltd. See [CBETA-NOTICE.md](CBETA-NOTICE.md) for a bilingual explanation of the five requirements, edition information and license boundaries. The original Chinese text of Section 1 of CBETA’s copyright notice is reproduced in [CBETA-NOTICE.md](CBETA-NOTICE.md), together with source and edition information.
 
 **Working translations:** The English renderings of Chinese canonical quotations are research translations assisted by generative AI, not official translations by CBETA or 84000. To the extent a rendering adapts protected CBETA material in reliance on CC BY-NC-SA 4.0, the relevant adapted material is provided under that license, subject to its applicable terms, and excluded from the author's CC BY 4.0 grant. Public-domain uses and applicable statutory exceptions are unaffected. No additional permission is claimed.
 

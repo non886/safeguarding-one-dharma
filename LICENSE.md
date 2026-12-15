@@ -27,9 +27,9 @@ This grant does not cover third-party materials or the designated working transl
 
 ## 3. 來源及完整使用說明 / Source notices
 
-- CBETA Foundation（財團法人佛教電子佛典基金會）：[官方版權宣告](https://cbeta.org/copyright)；[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。三部漢譯經文所據版本為 CBETA 2026.R3；其他論文引文的版次限制見正文。大正藏底本權利標示：大藏出版株式會社 ©。五項使用要求及版本資訊見 [CBETA-NOTICE.md](CBETA-NOTICE.md)；官方第一節原文仍應依其要求附載。
+- CBETA Foundation（財團法人佛教電子佛典基金會）：[官方版權宣告](https://cbeta.org/copyright)；[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。三部漢譯經文所據版本為 CBETA 2026.R3；其他論文引文的版次限制見正文。大正藏底本權利標示：大藏出版株式會社 ©。五項使用要求及版本資訊見 [CBETA-NOTICE.md](CBETA-NOTICE.md)；CBETA 官方版權宣告第一節原文已附於 [CBETA-NOTICE.md](CBETA-NOTICE.md)，其中亦列有資料來源及版本資訊。
 - Bhikṣuṇī Thubten Damcho and team (2023), *The Basket Without Words, The Illuminator’s Matrix*, Toh 259, [84000](https://84000.co/translation/toh259); [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).
 
 ## 4. 發布狀態 / Release status
 
-本文件是 v1.4 授權範圍候選稿，依公開條款及合理引用原則整理，尚待作者核定。它不構成第三方同意或法律審查證明。 / This is a proposed scope notice for v1.4, pending author approval. It does not establish third-party permission or legal clearance.
+本文件說明 v1.4 公開候選稿所標示的授權範圍，依公開條款及合理引用原則整理；不構成第三方同意或法律審查證明。 / This notice describes the stated licensing scope of the public v1.4 candidate, based on published terms and principles of lawful quotation. It does not establish third-party permission or legal clearance.

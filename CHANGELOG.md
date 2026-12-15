@@ -2,7 +2,7 @@
 
 ## Unreleased — v1.4（發布準備中 / release preparation）
 
-2026-12-15。中文 v1.4-rc4.1（2026-12-15，rc4 義理正文不變）；英文 v1.4-rc4.1-en-draft3；GLOSSARY draft 0.5-public-candidate。下列紀錄描述候選稿，不表示正式發布。
+2026-12-15。中文 v1.4-rc4.1（2026-12-15，rc4 義理正文不變）；英文 v1.4-rc4.1-en-draft3；GLOSSARY draft 0.5-public-candidate。下列紀錄描述已公開之候選稿及其文辭校訂，不表示已建立正式發布版本。
 
 ### Added / 新增
 
@@ -19,7 +19,8 @@
 - 不預設 AI 具有有情識或倫理意願；區分佛學義理與技術假說。 / Do not presuppose AI sentience or ethical volition; distinguish doctrinal inquiry from technical hypotheses.
 - 英文全面依中文 rc4 修訂，統一核心句及佛學專名。 / English candidate revised against Chinese rc4.
 - 公開稿以摘要替代未確認可完整轉載的現代文獻；研究典藏版另存。 / Summarize modern sources whose full reproduction rights are unconfirmed; keep research archive separate.
-- - 研究專案更名為「一法常護」（Safeguarding One Dharma），同步更新中英文正文題名、README 及專案網址；研究義理與論證內容不變。 / Renamed the research project to Safeguarding One Dharma and updated the bilingual essay titles, README and repository URL, without changing the doctrinal analysis or arguments.
+- 研究專案更名為「一法常護」（Safeguarding One Dharma），同步更新中英文正文題名、README 及專案網址；研究義理與論證內容不變。 / Renamed the research project to Safeguarding One Dharma and updated the bilingual essay titles, README and repository URL, without changing the doctrinal analysis or arguments.
+- 校訂中英文第3.4節的標題與說理文字，明確區分規範來源、說理基礎及受持意願；同步整理術語表及授權說明的文字，保留經文、研究範圍與結論。 / Refined the bilingual wording of Section 3.4 to distinguish the source of norms, the basis of reasoning, and willingness to uphold the teaching; updated glossary and licensing notices without changing scriptural quotations, research scope, or conclusions.
 
 ### Fixed / 更正
 
@@ -31,7 +32,7 @@
 
 ### Pending / 尚待完成
 
-作者確認英譯及公開範圍、附載 CBETA 官方第一節原文、確認實際 GitHub 分支；其餘文獻限制依正文揭露。 / Author approval, inclusion of the official CBETA section 1 notice, and branch verification precede merge and release. Remaining source limitations are disclosed in the essays.
+英文譯文仍可進一步核定；尚未完成的文獻考證及研究限制詳見正文與術語表。CBETA 官方使用說明已附載，公開候選稿已合併至 main；正式版本標籤尚未建立。 / Further translation review and unresolved source checks are documented in the essays and glossary. The official CBETA notice has been included and the public candidate merged into main; a formal release tag has not yet been created.
 
 ## v1.3 — 前一版本 / Previous version
 
