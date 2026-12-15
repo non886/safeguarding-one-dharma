@@ -19,6 +19,7 @@
 - 不預設 AI 具有有情識或倫理意願；區分佛學義理與技術假說。 / Do not presuppose AI sentience or ethical volition; distinguish doctrinal inquiry from technical hypotheses.
 - 英文全面依中文 rc4 修訂，統一核心句及佛學專名。 / English candidate revised against Chinese rc4.
 - 公開稿以摘要替代未確認可完整轉載的現代文獻；研究典藏版另存。 / Summarize modern sources whose full reproduction rights are unconfirmed; keep research archive separate.
+- - 研究專案更名為「一法常護」（Safeguarding One Dharma），同步更新中英文正文題名、README 及專案網址；研究義理與論證內容不變。 / Renamed the research project to Safeguarding One Dharma and updated the bilingual essay titles, README and repository URL, without changing the doctrinal analysis or arguments.
 
 ### Fixed / 更正
 
