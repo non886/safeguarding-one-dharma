@@ -1,5 +1,5 @@
 ---
-title: 'Do Not Urge Others Toward What You Yourself Do Not Desire: A Principle Encompassing the Bodhisattva Precepts in the Wuzi Baoqie Jing and Its Bearing on AI Safety'
+title: 'Safeguarding One Dharma — Do Not Urge Others Toward What You Yourself Do Not Desire: A Principle Encompassing the Bodhisattva Precepts in the Wuzi Baoqie Jing and Its Bearing on AI Safety'
 author: non886
 date: '2026-09-22'
 revision_date: '2026-12-15'
@@ -11,7 +11,9 @@ publication_status: 'English candidate draft; pending author review and source a
 tags: [AI Safety, Value Learning, Constitutional AI, Buddhist Ethics]
 ---
 
-# Do Not Urge Others Toward What You Yourself Do Not Desire: A Principle Encompassing the Bodhisattva Precepts in the *Wuzi Baoqie Jing* and Its Bearing on AI Safety
+# Safeguarding One Dharma
+
+## Do Not Urge Others Toward What You Yourself Do Not Desire: A Principle Encompassing the Bodhisattva Precepts in the *Wuzi Baoqie Jing* and Its Bearing on AI Safety
 
 **Author:** non886  
 **Original date:** 2026-09-22  
