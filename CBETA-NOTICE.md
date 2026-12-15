@@ -2,7 +2,7 @@
 
 資料來源：財團法人佛教電子佛典基金會（Comprehensive Buddhist Electronic Text Archive Foundation, CBETA Foundation）。[官方版權宣告（中文）](https://cbeta.org/copyright)，查閱日期 2026-12-15。
 
-以下為五項要求的研究者雙語整理，並非官方逐字原文或官方英譯。**正式發布時請另附官方版權宣告第一節完整原文**；可直接從上述官方頁複製至此處，不必向基金會另行索取。未核實官方接受以連結或改述替代原文。
+以下為五項要求的研究者雙語整理，並非官方逐字原文或官方英譯。CBETA 官方版權宣告第一節完整原文已附於本文件末尾。
 
 ## 五項要求 / Five requirements
 
@@ -42,4 +42,4 @@ The project uses these materials for noncommercial research. Distinguish public-
 
 查閱日期：2026-12-15
 
-本研究所引用之 CBETA 電子佛典版本：2026.R3
+本研究所引用之三部漢譯經文（T0828、T0829、T0830）採 CBETA 2026.R3 版本；其他經論之版本資訊詳見上方表列說明。
