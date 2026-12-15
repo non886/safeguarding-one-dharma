@@ -1,148 +1,371 @@
 ---
-title: "\"What You Yourself Do Not Desire, Do Not Urge Upon Others\": The Bodhisattvas' Master Principle of Śīla in the Wuzi Baoqie Jing and Its Bearing on AI Safety"
-author: "non886"
-date: "2026-09-22"
-license: "CC-BY-4.0"
-tags: ["AI Safety", "Value Learning", "Constitutional AI", "Buddhist Ethics"]
+title: 'Do Not Urge Others Toward What You Yourself Do Not Desire: A Principle Encompassing the Bodhisattva Precepts in the Wuzi Baoqie Jing and Its Bearing on AI Safety'
+author: non886
+date: '2026-09-22'
+revision_date: '2026-12-15'
+version: 'v1.4-rc4.1-en-draft3'
+source_version: 'v1.4-rc4.1 (2026-12-15)'
+license: CC-BY-4.0
+license_scope: 'Original authorial discussion only; third-party quotations and materials excluded'
+publication_status: 'English candidate draft; pending author review and source and rights checks'
+tags: [AI Safety, Value Learning, Constitutional AI, Buddhist Ethics]
 ---
 
-# "What You Yourself Do Not Desire, Do Not Urge Upon Others": The Bodhisattvas' Master Principle of Śīla in the *Wuzi Baoqie Jing* and Its Bearing on AI Safety
+# Do Not Urge Others Toward What You Yourself Do Not Desire: A Principle Encompassing the Bodhisattva Precepts in the *Wuzi Baoqie Jing* and Its Bearing on AI Safety
 
-**Author**: (non886)[cite: 2]
-**Date**: 2026-09-22[cite: 2]
-**Version**: v1.3 (philologically revised & Constitutional AI updated edition)
-**License**: CC BY 4.0 (see [LICENSE](LICENSE.md))[cite: 2]
+**Author:** non886  
+**Original date:** 2026-09-22  
+**Chinese revision date:** 2026-12-15  
+**English revision date:** 2026-12-15  
+**Version:** v1.4-rc4.1-en-draft3 (English candidate draft, pending author approval)  
+**License:** The author's original discussion is licensed under CC BY 4.0 (see [LICENSE](LICENSE.md)); third-party materials are excluded.  
+**Publication status:** Candidate for public release, subject to author approval. Modern sources for which permission to reproduce full passages has not been confirmed are summarized and cited; full quotations are retained separately in the research archive.  
+**Translation note:** This English draft follows the Chinese [essay.md](essay.md), v1.4-rc4. English renderings of Chinese canonical passages are working translations prepared for this study, not quotations from existing English translations. The English terms follow the accompanying glossary, subject to author approval. Draft 2 includes a bilingual editorial review; added comparative notes are identified as such.
 
-> This is the English version of the full corrected analysis[cite: 2]. The Chinese original is [essay.md](essay.md)[cite: 2].
-> Interpretive mappings to AI safety are the author's interpretive claims, not assertions made by the sūtra itself[cite: 2].
+## Abstract
 
----
+Taking the *Wuzi Baoqie Jing* (無字寶篋經, T0828), translated by Bodhiruci under the Northern Wei, as its primary text, this study consults Divākara's Tang translations T0829 and T0830 (the latter a retranslation), as well as the Tibetan Toh 259, to investigate the one dharma that bodhisattvas should continually safeguard and its implications for artificial intelligence (AI) safety and value alignment. The passage explains specific forms of ethical conduct through examples of what one cherishes in one's own life, explicitly states that upholding the one dharma amounts to upholding the entire treasury of the Tathāgata's precepts, and connects the pursuit of happiness with reverent adherence to the true teaching and continuous safeguarding. This study calls this principle, understood as encompassing ethical conduct, “a principle encompassing the bodhisattva precepts.” With reference to the doctrinal background of the Buddha's unsurpassed perfect awakening, it distinguishes the encompassing scope of a principle, practitioners' understanding of it, and the actual effectiveness of safeguarding, and draws functional comparisons with value learning, Constitutional AI, and continuous safety oversight. All three extant Chinese translations and the corresponding Tibetan passage explicitly enumerate three shared examples concerning life, property, and one's wife (the Tibetan is consulted through the 84000 English translation). The origins of the seven examples distinctive to T0830 remain to be investigated; they therefore do not constitute the core evidence of this study. The study retains the original scriptural formulations, explores the potential for higher-level principles to guide and give rise to specific norms, does not recast the sūtra as a single modern principle of harmlessness, and makes no claim of demonstrated technical effectiveness.
+
+**Keywords:** *Wuzi Baoqie Jing*, bodhisattva precepts, encompassing principle, Buddhist ethics, AI safety, value alignment, Constitutional AI.
+
+## Research Background and Objectives
+
+In open-ended and continually changing application contexts, prohibitions enumerated in advance alone are unlikely to cover every possible safety problem. This study investigates three questions: whether higher-level ethical principles can encompass, guide, and give rise to specific behavioral constraints; how principles and their supporting reasoning may be expressed as normative information usable by AI systems, and how their effects on behavioral alignment may be evaluated; and how safety principles can remain effective throughout extended conversations and multistage tasks. These are research questions, not technical conclusions directly entailed by scripture.
+
+Research on Buddhism and AI ethics already exists. Hongladarom (2020) examines AI and robotics ethics from a Buddhist perspective. Lin (2023) discusses Buddhist humanistic thought, dependent arising, the middle way, the pursuit of happiness and freedom from suffering, and the ethical reasoning that extends one's own wish not to be harmed to others; he also considers differences between AI and humans regarding mind and volition.[^hong][^lin] This study does not claim that comparing Buddhist reciprocity ethics with AI is itself an original discovery. Rather, it focuses on the argumentative structure of the *Wuzi Baoqie Jing* and its parallel translations: the safeguarding of the treasury of precepts through one dharma, experiences of cherishing what is one's own, reverent adherence to the true teaching, and safeguarding day and night. It investigates their relationship to higher-level principles, the derivation of norms, and safety generalization. Here, safety generalization means that an AI system can still produce behavior conforming to predetermined safety norms in test scenarios not individually enumerated in the research norms and separated from the study's examples or training cases. “Not enumerated” and “separated” refer to data controllable within this study; they do not imply that the model is known never to have encountered similar scenarios. This defines the research focus; it does not constitute an exhaustive literature review or proof of priority.
 
 ## 1. Source Text and Textual Background
 
-### 1.1 Source Text Passage (CBETA T17 no. 828 & Tibetan Toh 259 Parallel)
+### 1.1 Primary Text
 
-**Sūtra**: *Fo shuo Wuzi Baoqie Jing* (佛說無字寶篋經, "The Sūtra of the Wordless Treasure Casket"), translated by Bodhiruci (菩提流支) of the Northern Wei[cite: 2].
-**Location**: CBETA 2026.R2, T17, no. 828, p. 871c1-15[cite: 2].
+The *Wuzi Baoqie Jing*, translated by the Indian Tripiṭaka master Bodhiruci under the Northern Wei.[^t828] Before the passage in question, the Buddha explains the dharmas that bodhisattvas should eliminate; this passage explains the one dharma they should safeguard day and night; the subsequent passage explains the meaning of the awakening attained by the Tathāgatas. This study is confined to the safeguarding passage and does not interpret the one dharma as the sole principle of practice in the entire sūtra.
 
-**Translation of the Chinese passage (Author's rendering from T828)**[cite: 2]:
+> At that time, Brahmā Shengsiwei (勝思惟) said to the Buddha, “World-Honored One, what is the one dharma that bodhisattvas should safeguard day and night?” The World-Honored One then said to the bodhisattva Shengsiwei, “Good man, for bodhisattvas it is this: do not urge others toward what you yourself do not desire. Good man, if men or women of good family uphold this dharma, they uphold the entire treasury of the Tathāgata's precepts. Why? Good man, one who cherishes their own life does not kill living beings; one who cherishes their own property does not steal the property of others; one who cherishes their own wife does not encroach upon another’s wife. Good man, such sentient beings form this intention, saying, ‘I reverently follow the Tathāgata's true teaching.’ Those good men should constantly and diligently safeguard this dharma. For what reason? Good man, if men or women of good family seek unsurpassed, true and perfect great awakening, they all seek it for the sake of happiness; none seeks suffering for themselves. In the world there are only those who wish to experience happiness. For this reason I speak these words. You should know: do not urge others toward what you yourself do not desire. Good man, this is the one dharma that bodhisattvas should constantly safeguard day and night.”
 
-> At that time, Viśeṣacintā Brahmā said to the Buddha: "World-Honored One! What is the one dharma that bodhisattvas guard day and night?"[cite: 2]
-> The World-Honored One said to the bodhisattva Viśeṣacintā: "Good man! It is this: what you yourself do not desire, do not urge upon others[cite: 2].
-> Good man! If any man or woman of good family upholds this dharma, that man or woman upholds the entire treasury of the Tathāgata's precepts[cite: 2].
-> Why? Good man! One who cherishes one's own life does not kill; one who cherishes one's own wealth does not steal others' goods; one who cherishes one's own wife does not violate others' wives[cite: 2].
-> Good man! Such beings form this intention, saying, 'I revere and follow the Tathāgata's true teaching.' Those good men and women should constantly and diligently guard this dharma[cite: 2].
-> For what reason? Good man! If any man or woman seeks unsurpassed, supreme, perfect enlightenment (anuttara-samyak-saṃbodhi), that person seeks it for the sake of happiness; there is no one who seeks suffering for oneself. In the world there are only those who wish to experience happiness. For this reason I speak these words. You should know: what you yourself do not desire, do not urge upon others[cite: 2].
-> Good man! This is the one dharma that bodhisattvas should guard day and night."[cite: 2]
+### 1.2 Textual Witnesses and Titles
 
-*(Comparative Reference: 84000 translation from Tibetan Kangyur Toh 259)*:
-> *"Viśiṣṭacinti, whatever you yourself do not desire, do not apply it to others. Why? If you ask who guards the entire collection of the Tathāgata’s training..."*
+| Canonical reference | Title | Translator or transmission |
+| --- | --- | --- |
+| T0828 | 無字寶篋經 (*Wuzi Baoqie Jing*) | Bodhiruci, Northern Wei |
+| T0829 | 大乘離文字普光明藏經 (*Dasheng Liwenzi Puguangmingzang Jing*) | Divākara, Tang |
+| T0830 | 大乘遍照光明藏無字法門經 (*Dasheng Bianzhao Guangmingzang Wuzi Famen Jing*) | Retranslation by Divākara, Tang |
+| Toh 259 | Tibetan version preserved in the Kangyur | Tibetan transmission |
 
----
+84000 lists the short Sanskrit title *Anakṣarakaraṇḍakavairocanagarbha*, the Tibetan transliteration *yi ge med pa’i za ma tog rnam par snang mdzad kyi snying po*, and the English title *The Basket Without Words, The Illuminator’s Matrix*.[^toh]
 
-### 1.2 Sanskrit Title, Tibetan Version, and Fragmentary Manuscript Evidence
+The full Sanskrit and Tibetan titles remain to be verified against primary sources; this study uses only the short titles above for which a source is identified.
 
-According to the DILA catalog and research published by 84000 (Toh 259), Chinese Taishō nos. 828, 829, and 830 represent parallel or closely related translations of the same underlying text.
+According to 84000's introduction, i.9 and i.11–i.12, a further Chinese translation by Buddhaśānta dating to 529 is now lost and is recorded in the *Lidai Sanbao Ji* (歷代三寶紀, T2034). The Tibetan translation was already recorded in the Denkarma catalogue, dated to approximately 812. The Degé colophon identifies Jinamitra, Dānaśīla, Munivarman, and Yeshé Dé as participants in its editing and finalization, whereas the Stok colophon does not name the translators.[^toh]
 
-* **Sanskrit Title**: *Āryānakṣarakaraṇḍakavairocanagarbha-nāma-mahāyānasūtra* (short form: *Anakṣarakaraṇḍakavairocanagarbha*).
-* **Tibetan Version**: Preserved in the Kangyur under **Toh 259**:
-  `འཕགས་པ་ཡི་གེ་མེད་པའི་ཟ་མ་ཏོག་རྣམ་པར་སྣང་མཛད་ཀྱི་སྙིང་པོ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།`
-* **Status of Sanskrit Manuscripts**:
-  There is currently **no known complete Sanskrit manuscript** for this sūtra. However, both its Sanskrit title (*Āryānakṣarakaraṇḍakavairocanagarbha-nāma-mahāyānasūtra*) and a **fragmentary manuscript leaf** are well documented. Scholars identified a single folio of Sanskrit fragments embedded within the Stein collection at the British Library (**Or.15010**, originally cataloged among *Vajracchedikā Prajñāpāramitā Sūtra* fragments), corresponding precisely to the concluding portion of the text (Toh 259, folios 263b.2–264a.3). Thus, the precise philological statement is: **The sūtra possesses an established Sanskrit title and surviving Sanskrit manuscript fragments, though no complete Sanskrit manuscript has been recovered.**
+84000's introduction i.11 and note 12 cite Harrison (2015, pp. 833, 851, 863–865) regarding Sanskrit fragments of the concluding portion of this sūtra among Sanskrit manuscripts of the *Vajracchedikā* held by the British Library. These are not fragments of the ethical-conduct passage studied here. The precise shelfmark, corresponding Tibetan folio numbers, and manuscript images have not been independently verified. This study does not reconstruct the Sanskrit of its core passage from these fragments, nor does it equate the absence of a discovered complete Sanskrit text with the loss of every Sanskrit witness.[^toh]
 
----
+## 2. Textual Notes and Interpretation
 
-## 2. Textual Notes
+### 2.1 Designations of the Interlocutor
 
-1. **Speaker**: The questioner is Viśeṣacintā **Brahmā**, while the Buddha's reply addresses him as Viśeṣacintā **bodhisattva**; later he is grouped among "the great bodhisattvas."[cite: 2] This alternation between "Brahmā" and "bodhisattva" is a feature of the source text itself, not a translation error[cite: 2].
-2. **Genre**: This passage is not a specific precept (a rule laid down by the Buddha) but the **master principle** by which bodhisattvas guard the precepts — consistent with the premise that in Buddhism the authority to lay down precepts belongs to the Buddha alone: after his parinirvāṇa, disciples take "the precepts as their teacher" (《佛遺教經》: "know that this is your great teacher, no different from my living among you")[cite: 2]. What is given here is such a lawgiver's "one dharma" that subsumes them all[cite: 2].
-3. **The word "urge" (勸)**: The sense is "do not counsel, press, or induce others to do what you yourself do not desire."[cite: 2]
-4. **Triple repetition**: The principle appears at the opening, after the argument, and at the close — a "thesis → derivation → restatement" structure that marks it as the passage's organizing theme[cite: 2].
-5. **Cross-reference**: The same interlocutor, Viśeṣacintā Brahmā, is the central figure of the *Sheng Sīwei Fantian Suowen Jing* 勝思惟梵天所問經 (T15, no. 587, also translated by Bodhiruci), a dialogue sūtra on bodhisattva conduct[cite: 2].
+T0828 calls the questioner Brahmā Shengsiwei and calls him bodhisattva Shengsiwei immediately before the Buddha's reply. The closing passage also refers to “Shengsiwei and the other great bodhisattvas” (the precise page, column, and line references remain to be established). Earlier passages repeatedly designate Shengsiwei a bodhisattva, while the Buddha also addresses him as Brahmā. The alternation is thus consistent with other passages within the sūtra. An additional note for English readers: the English draft romanizes the Chinese name as Shengsiwei; 84000 identifies the corresponding Tibetan interlocutor as Viśeṣacintin (see its introduction i.2 and note 37). This identification is comparative, not a reconstruction of the Sanskrit underlying T0828. Whether it reflects the wording of an Indian source requires comparison with other witnesses. The *Shengsiwei Fantian Suowen Jing* (勝思惟梵天所問經, T0587), also translated by Bodhiruci, may be consulted; a shared interlocutor does not by itself establish a direct textual relationship.[^t587]
 
----
+### 2.2 A Principle Encompassing the Bodhisattva Precepts and the Establishment of Precepts
+
+The expression “a principle encompassing the bodhisattva precepts” is a research term introduced in this study on the basis of the passage's statement that upholding one dharma amounts to upholding the entire treasury of the Tathāgata's precepts. “Encompassing” here denotes bringing together and comprehending multiple forms of ethical conduct. It is not a technical term used in this passage, nor does it refer to dhāraṇī (陀羅尼). The passage explains the one dharma that bodhisattvas should continually uphold and its relation to the entire treasury of the Tathāgata's precepts; it does not enumerate individual disciplinary rules. With respect to precepts established by the Buddha, Buddhist disciples take those precepts as the basis of their observance. The instruction in the *Sūtra of the Buddha's Bequeathed Teaching* to revere the prātimokṣa after the Buddha's passing provides relevant doctrinal background for practicing in accordance with precepts, without establishing that the precepts discussed in the two sūtras are identical.[^t389] Precepts established by the Buddha, as discussed here, are not identical to communal regulations of the saṅgha, later monastic codes, or personal vows.
+
+### 2.3 The Meaning of 勸 (Urging)
+
+The word 勸 primarily denotes advising, exhorting, or inducing, and does not necessarily imply compulsion. Considering the examples of not killing, not stealing others' property, and not encroaching upon another’s wife together with T0829's formulation “do not impose on others what you yourself would not be at ease with” (非己所安不加於物), this study understands the safeguarding principle as extending beyond verbal exhortation to the practitioner's own conduct. This is a contextual interpretation based on the parallel translations, not the direct lexical meaning of 勸. Nor does it restrict the scope of the one dharma to what is termed harmful conduct in modern discourse.
+
+### 2.4 Argumentative Structure
+
+The core statement occurs in full twice: at the opening of the answer and after the reasoning. The conclusion refers back to it as “this is the one dharma” and enjoins safeguarding it day and night. The passage can be organized as follows: declaration of the one dharma to be upheld; explanation of its relationship to upholding the entire treasury of precepts; examples; reverent adherence to the true teaching; explanation of the motivation of seeking happiness; restatement of the principle; and the injunction to safeguard it day and night.
 
 ## 3. Doctrinal Analysis
 
-**3.1 The core principle**: "What you yourself do not desire, do not urge upon others — this is the one dharma that bodhisattvas should guard day and night."[cite: 2] This is a **golden-rule-style principle of reciprocity**[cite: 2]. Its significance lies in the fact that the Buddha does not enumerate prohibitions; he gives the **inner mechanism that generates all prohibitions** — the sūtra explicitly states that upholding this one dharma amounts to upholding the entire treasury of the Tathāgata's precepts[cite: 2].
+### 3.1 The Doctrinal Relationship between the Buddha's Unsurpassed Perfect Awakening and the Encompassing of the Treasury of Precepts by One Dharma
 
-This claim — that one dharma subsumes all dharmas of restraint — presupposes the speaker's state of supreme enlightenment (*samyak-saṃbodhi*) and omniscience (*sarvajñatā*): as one who knows all phenomena, the Buddha can let a single principle cover every situation that calls for restraint; were the lawgiver's knowledge limited, a single principle could not guarantee coverage of all cases[cite: 2].
+#### 3.1.1 正遍知 and 正等覺 (Perfect Awakening / the Perfectly Awakened One)
 
-**3.2 The argument (two steps)**[cite: 2]
-- *Step one — from self-love to love of others (empirical derivation)*: The ground for not harming others requires no external authority; it extends from one's own already-present experience of cherishing oneself[cite: 2].
-- *Step two — universality of motivation (transcendental derivation)*: Whoever seeks supreme enlightenment seeks it for the sake of happiness; no one in the world seeks suffering for themselves[cite: 2]. Therefore whatever causes suffering to others violates the deep shared motivation of all beings (the wish to be free from suffering and to experience happiness)[cite: 2].
+According to the *Sanzang Fashu* (三藏法數) and the *Fo Guang Buddhist Dictionary* (佛光大辭典), 正遍知 is also called 正等覺. In the case of samyaksaṃbodhi (三藐三菩提), older Chinese renderings include 正遍知 and 正遍知道, while newer renderings include 正等覺 and 正等正覺. In the case of samyaksaṃbuddha (三藐三佛陀), the referent is the perfectly awakened one (正遍知者 or 正等覺者). These are correspondences among Chinese Buddhist terms, not a claim that the two Sanskrit expressions are grammatically identical or have the same referent, nor an identification of the original Sanskrit wording of the corresponding passage in this sūtra.[^sansang][^foguang]
 
-**3.3 The endogenous sequence: "first self-love, then reverent compliance"**: Note the order: such beings **already**, out of self-love, refrain from killing, stealing, and violating others' spouses; only upon hearing this teaching do they say, "I revere and follow the Tathāgata's true teaching," and then diligently guard it[cite: 2]. That is: **morality is first established in lived experience; the teaching merely names and consolidates it**[cite: 2]. Norms are not externally imposed prohibitions but the recognition and guarding of intrinsic values[cite: 2].
+In the chapter on awakening (菩提品) of fascicle 38 of the *Yogācārabhūmi*, translated by Xuanzang, the text states: “He is called the perfectly awakened one because he awakens to dharmas in accordance with their ultimate reality.” Han Qingjing quotes this statement in his discussion of estimation based on appearances (見相測量) in fascicle 19 of the *Yogācārabhūmi Keju Pixun Ji*. In his lectures on fascicle 19 (T226), Venerable Miaojing explains that perfect awakening consists in awakening to all dharmas in accordance with the ultimate reality of their true nature, neither exceeding nor falling short of it.[^yoga2][^pixun][^miaojing] On this basis, the study does not reduce the meaning of 正遍知 to the breadth of one's knowledge. See Appendices A–C for relevant canonical, lexicographical, commentarial, and lecture sources.
 
-**3.4 "Guarding day and night" as continuous practice**: Here the precepts are understood as a sustained state of vigilance, not a static set of rules[cite: 2].
+#### 3.1.2 Doctrinal Background of Unsurpassed Perfect Awakening
 
----
+Fascicle 38 of the *Yogācārabhūmi* explains awakening in terms of two abandonments and two kinds of knowledge. The two abandonments are the abandonment of the afflictive hindrances and the abandonment of the cognitive hindrances. The two kinds of knowledge are, first, because the afflictive hindrances have been abandoned, knowledge that is definitively free from defilement and unbound by any affliction; and second, because the cognitive hindrances have been abandoned, knowledge that is unimpeded and unobstructed with respect to everything knowable. The treatise also explains unsurpassed perfect awakening in terms of pure knowledge, omniscience, and unimpeded knowledge, and further in terms of the 140 qualities unique to a Buddha together with the Tathāgata's non-contention, knowledge in accordance with resolve, unhindered knowledges, and so forth. These are alternative expositions of awakening, not a sequential enumeration of stages of realization.[^yoga1]
 
-## 4. The Parallel Text: *Dasheng Bianzhao Guangmingzang Wuzi Famen Jing* (Key Addition)
+According to the treatise, knowledge is called pure because all afflictions and their habitual traces have been definitively abandoned. Omniscience means knowing as they truly are all realms, all things, all categories, and all times, with knowledge operating without impediment. Realms include world-systems and the realm of sentient beings. Things include the conditioned and the unconditioned. Categories refer to the innumerable distinctions within these two kinds of things, including differences of particular characteristics and their successive kinds, common characteristics, causes and effects, realms and destinies, and the wholesome, unwholesome, and indeterminate. Times include past, future, and present. Unimpeded knowledge means that, upon merely directing attention, knowledge operates throughout everything without obstruction, swiftly and without impediment; it does not depend on repeatedly directing attention and reflecting, but comprehends everything through a single act of directing attention.[^yoga1]
 
-The same teaching appears in an expanded version in the *Mahāyāna* text *Dasheng Bianzhao Guangmingzang Wuzi Famen Jing* (大乘遍照光明藏無字法門經, T17, no. 829), translated by Divākara of the Tang, which extends the three examples to **ten items**, mapping precisely onto the **ten wholesome actions (daśa-kuśala-karmapatha)**[cite: 2]:
+**Non-defiled ignorance and the abandonment of the cognitive hindrances.** In the alternative exposition of pure knowledge, omniscience, and unimpeded knowledge, fascicle 38 explicitly states: “The permanent eradication without remainder of all afflictions and their habitual traces, and the permanent abandonment without remainder of non-defiled ignorance in all its kinds, are called unsurpassed perfect awakening.”[^yoga1] This passage states not only the former but also the latter. Both belong to the account of unsurpassed perfect awakening given in this exposition; the former alone should not be taken as a complete summary.
 
-| # | Expanded sūtra passage | Wholesome action | Domain |
-| --- | --- | --- | --- |
-| 1 | Cherish one's life → do not kill | Abstain from killing | Physical (Body) |
-| 2 | Cherish one's wealth → do not steal | Abstain from stealing | Physical (Body) |
-| 3 | Cherish one's wife → do not violate others' wives | Abstain from sexual misconduct | Physical (Body) |
-| 4 | Cherish truthful speech → do not deceive | Abstain from false speech | Verbal (Speech) |
-| 5 | Cherish harmony → do not sow discord | Abstain from divisive speech | Verbal (Speech) |
-| 6 | Cherish uprightness → no devious/frivolous speech | Abstain from frivolous speech | Verbal (Speech) |
-| 7 | Cherish gentleness → no harsh words | Abstain from harsh speech | Verbal (Speech) |
-| 8 | Cherish contentment → no greed toward others | Abstain from covetousness | Mental (Mind) |
-| 9 | Cherish benevolence → no anger toward others | Abstain from ill will | Mental (Mind) |
-| 10 | Cherish right views → do not teach wrong views | Abstain from wrong views | Mental (Mind) |
+In explaining “attaining for a single moment the samādhi called ‘Granting Unobstructed Knowledge’” (得一剎那名無障礙智三摩地), fascicle 50 of Han Qingjing's commentary interprets the single moment in terms of the final stage of training and states that, through the arising of the diamond-like samādhi, non-defiled ignorance in all its kinds is permanently abandoned without remainder, and knowledge operates without impediment in relation to knowable objects.[^pixun50]
 
-**Significance**: "One dharma subsumes all precepts" is a concrete demonstration — a single principle running through the three domains of **action (body), speech, and motivation/belief (mind)**[cite: 2].
+In his lectures on fascicle 50 (T474), Venerable Miaojing explains this commentary by identifying non-defiled ignorance in this context with the cognitive hindrances and defiled ignorance with the afflictive hindrances. He further explains “in all kinds” (遍一切種) by referring to the vast range of objects of non-defiled ignorance, extending to all dharmas, and explains how wisdom operates without impediment in relation to its objects after non-defiled ignorance has been abandoned.[^miaojing50] The study draws on this explanation to understand the doctrinal relationship among the permanent abandonment of non-defiled ignorance in fascicle 38, the abandonment of the cognitive hindrances, and knowledge unimpeded and unobstructed with respect to everything knowable. This is an explanation within the context of the relevant treatise and commentary; it does not restrict the entire content of the two hindrances to defiled and non-defiled ignorance respectively.
 
----
+This doctrinal background shows why the Buddha's unsurpassed perfect awakening cannot be explained solely in terms of the breadth of what is known or the speed of cognition: abandonment of hindrances and realization of knowledge must also be considered. The study does not directly equate Buddhist non-defiled ignorance, the cognitive hindrances, or the diamond-like samādhi with AI's limitations of knowledge, training processes, or computational mechanisms. Nor does it develop further the final stage of bodhisattva training or the sequence of realizations associated with the diamond-like samādhi. See Appendices C.3 and C.4 for the relevant commentary and lectures.
+
+In explaining the Tathāgata's epithets, the same fascicle characterizes the perfectly awakened one through awakening to dharmas in accordance with their ultimate reality; the knower of worlds through knowledge of all categories of defiled and pure characteristics in world-systems and the realm of sentient beings; and the unsurpassed trainer of persons through knowledge of the supreme means of disciplining minds. The meaning of teacher of gods and humans also includes guiding beings toward explicit meanings, clarifying meanings not yet understood, dispelling doubts, revealing profound matters, and rightly instructing gods and humans so that they may escape all suffering. The treatise further explains the name Buddha in terms of directly and perfectly awakening in every way to groups of dharmas conducive to benefit, conducive to detriment, and conducive to neither benefit nor detriment.[^yoga2]
+
+Accordingly, the meaning of 正遍知 discussed here should be understood against the doctrinal background of the Buddha's unsurpassed perfect awakening. The *Yogācārabhūmi* explains this awakening not only in terms of knowledge unimpeded and unobstructed with respect to all that is knowable, but also in terms of the abandonment of the two hindrances, the permanent eradication without remainder of all afflictions and their habitual traces, and the permanent abandonment without remainder of non-defiled ignorance in all its kinds. With reference to these teachings, this study considers the doctrinal background of the safeguarding principle in light of the Buddha's unsurpassed perfect awakening, true knowledge of dharmas, skill in disciplining minds, and qualities of instruction and teaching. This is a doctrinal interpretation drawing on different canonical texts, not a causal proposition directly stated by the two texts.
+
+#### 3.1.3 The Research Significance of Encompassing through One Dharma and Deriving Norms
+
+The sūtra directly states that upholding this dharma amounts to upholding the entire treasury of the Tathāgata's precepts. T0829 also brings the three examples together in the statement “such and similar forms of conduct are all called one dharma.” The passage asserts the relationship in this direction; it neither states the converse nor sets out a procedure for deriving individual disciplinary rules. The encompassing relationship used here is not defined as a necessary and sufficient condition in formal logic. The study distinguishes four levels: (1) encompassing ethical conduct, a doctrinal interpretation of the passage; (2) guiding specific conduct, a development of its doctrinal meaning; (3) deriving behavioral constraints applicable to new circumstances from a fundamental principle, a research proposition retained here; and (4) whether every specific precept can be fully derived, which remains to be demonstrated. For example, the assertion that upholding one dharma amounts to upholding the entire treasury of precepts does not itself establish that the concrete regulations governing robes, bowls, or formal acts of the saṅgha can be determined from that sentence. Research on norm derivation must distinguish examples explicitly listed in the sūtra, conduct not individually listed but amenable to investigation in terms of shared reasoning, and situations that require reference to other teachings, specific norms, and factual information before a judgment can be made.
+
+The encompassing scope of the principle declared by the Buddha, whether practitioners can understand it fully and apply it correctly, and the actual effectiveness of safeguarding remain distinct levels. Practitioners must still reflect in accordance with the teaching, continually keep it in mind, and diligently safeguard it. Fascicle 19 of the *Pixun Ji*, in discussing ordinary beings' estimates of the Tathāgata's qualities, also suggests that the qualities attained by the Buddha should not be identified with ordinary beings' understanding of them. This study does not further develop an analogy between such estimation and AI.[^pixun] It investigates the relationship between the Buddha's declaration of the one dharma to be upheld, practitioners' judgment of specific conduct in accordance with the teaching, and continuous safeguarding.
+
+For AI safety, increases in the amount of knowledge, computational capacity, and reasoning ability cannot be directly equated with ethical perfection or safe behavior. The two hindrances, pure knowledge, omniscience, and unimpeded knowledge in Buddhism cannot be directly transferred as AI technical terms. Increasing AI capabilities and the Buddhist processes of abandoning hindrances and realizing knowledge are not processes of the same nature. The knowledge and judgment of AI norm designers are limited; AI behavior is likewise constrained by training data, model capabilities, accessible information, and operational conditions. The formulation and application of norms and the effectiveness of safeguards therefore require verification and oversight. This is an implication for modern interdisciplinary research, not a technical theory directly stated in Buddhist scripture.
+
+### 3.2 Experiences of Cherishing What Is One's Own and Extending Consideration to Others
+
+“Experiences of cherishing what is one's own” (自愛經驗) is an analytical expression used here to summarize the examples of cherishing one's life, valuing one's property, and safeguarding one's marital relationship (the latter is a summary of 愛自妻 and 自護妻室). It does not specifically denote modern psychological self-compassion or presuppose that the “cherishing” involved must constitute the Buddhist affliction of craving. The passage explains the ethical conduct of refraining from killing, stealing others' property, and encroaching upon another’s wife by referring to what practitioners themselves cherish and value. This study characterizes the reasoning as extending consideration from oneself to others, without treating such cherishing as a sufficient condition that necessarily produces wholesome conduct.
+
+The normative requirement in the passage is declared by the Buddha, not derived solely from sentient beings' existing desires or preferences. Statements such as “one who cherishes their own life does not kill living beings” should be understood together with the context of upholding one dharma, reverently following the true teaching, and safeguarding it day and night. The study emphasizes how the sūtra explains reasons for ethical conduct in terms of what practitioners cherish. It does not recast this reasoning as an ethical theory based exclusively on interests or rights.
+
+### 3.3 The Shared Motivation of Seeking Happiness and Freedom from Suffering
+
+The passage further explains the motivation of seeking happiness rather than suffering by stating that those who seek unsurpassed awakening also do so for happiness. T0829 explicitly states that the pursuit of awakening is also for the happiness of both oneself and others, providing an important reference for understanding the purpose of bodhisattvas' safeguarding this dharma. The happiness of awakening should not be directly equated with worldly sensual pleasure, nor should subjective suffering and happiness be taken as the sole standard for judging all wholesome and unwholesome conduct. This does not directly entail a technical objective for AI to maximize happiness or benefit.
+
+### 3.4 An Endogenous Ethical Account: Cherishing What Is One's Own, Then Reverent Adherence
+
+T0828 first gives the examples of cherishing what is one's own and then describes sentient beings forming the intention to reverently follow the Tathāgata's true teaching and safeguard it diligently. This sequence concerns the examples and the formation of that intention; the Buddha has already declared the one dharma to be upheld before giving the examples. This study understands the teaching as not only telling practitioners how to act, but also providing reasons intelligible through their own experience. It calls this an “endogenous ethical account,” an analytical concept introduced by this study rather than an established Buddhist technical term. The teaching uses practitioners' existing experience as a basis for explaining the reasons for norms, guiding them to understand those reasons and develop willingness to uphold the teaching proactively. The norms are declared by the Buddha, while experiences of cherishing what is one's own provide the basis for the reasoning. “Endogenous” refers primarily to practitioners' understanding of the reasons for norms and the formation of willingness to uphold them; it does not mean that ethical norms arise entirely from individual preferences. The study thus considers the relationship among the examples, understanding the reasons for ethical conduct, reverent adherence to the true teaching, and diligent safeguarding. This is an analysis of the argumentative structure, not a psychological process, logical derivation procedure, or sequence of realization explicitly prescribed step by step in the sūtra.
+
+The narrative sequence does not demonstrate that all sentient beings already practice the same wholesome conduct before hearing the teaching, nor does it mean that the teaching merely confirms existing morality. Cherishing what is one's own, the Buddha's instruction, ethical understanding, and willingness to practice are related; external teaching and proactive observance should not be regarded as mutually exclusive.
+
+### 3.5 Safeguarding Day and Night
+
+The passage begins with a question about safeguarding day and night and ends with the injunction to do so. Safeguarding is not a one-time acceptance of norms, but continuous practice by those who uphold them in differing circumstances. T0829's injunction to “always keep it in mind” likewise suggests that practitioners should not merely understand the dharma when hearing the teaching, but continually remember and safeguard it in everyday conduct. This study investigates the relationship between the principle and actual behavior, without claiming that the one dharma can replace the other trainings in ethical discipline, concentration, and wisdom.
+
+## 4. Comparison of Parallel Translations and Scope of the Study
+
+### 4.1 Divākara's Translation, T0829
+
+The corresponding passage in the *Dasheng Liwenzi Puguangmingzang Jing* follows.[^t829]
+
+> “Good man, you also asked me, ‘What is the one dharma that bodhisattvas should constantly uphold?’ Good man, bodhisattvas should not impose on others what they themselves would not be at ease with. If bodhisattvas safeguard this dharma, they thereby observe all the precepts of the buddhas, the tathāgatas. Why? One who cherishes their own life should not kill living beings; one who values their own property should not steal; one who safeguards their own wife should not encroach upon another’s wife. Such and similar forms of conduct are all called one dharma. Good man, those who reverently follow the Tathāgata's words should always keep this one dharma in mind. Why? No sentient being delights in suffering; whatever they do, they seek happiness and well-being. Even when bodhisattvas seek unsurpassed perfect awakening, they do so for the happiness of both themselves and others. Good man, for this reason I speak these words: do not impose on others what you yourself would not be at ease with. Such is the one dharma that bodhisattvas should constantly uphold.”
+
+Textual note: In CBETA 2026.R3, the apparatus for 常 in this passage reads “常【大】，堂【宋】” (the Taishō reading is 常; the Song edition reads 堂).
+
+Among the three Chinese translations, T0829's formulations 非己所安不加於物 and 亦為自他皆得樂故 provide important references for this study. The former supplements the interpretation of the behavioral dimension of T0828; the latter explicitly connects the pursuit of awakening with the aim of happiness and well-being for both oneself and others.
+
+Particularly noteworthy is “such and similar forms of conduct are all called one dharma” (如是等行皆名一法): the passage brings together the different forms of ethical conduct under one dharma. The character 等 indicates that the examples are not an exhaustive enumeration. On this basis, the study investigates how shared doctrinal reasoning encompasses multiple forms of ethical conduct and the possibility of guiding and deriving specific behavioral constraints through one dharma. It does not take this statement as direct proof that every precept can be formally derived from a single proposition.
+
+### 4.2 Divākara's Retranslation, T0830
+
+The corresponding passage in the *Dasheng Bianzhao Guangmingzang Wuzi Famen Jing* follows.[^t830]
+
+> “Good man, you asked me what other dharma bodhisattva mahāsattvas should safeguard. I shall now explain it to you. Good man, there is one kind of dharma that bodhisattva mahāsattvas should constantly safeguard. What is this one dharma? Do not urge others toward what you yourself do not desire. Bodhisattva mahāsattvas should continually safeguard this one dharma. Why? If bodhisattva mahāsattvas safeguard this dharma, they thereby safeguard the entire treasury of the precepts of the buddhas, the tathāgatas. Among bodhisattvas, one who cherishes their own life should not kill; one who cherishes their own property should not steal; one who cherishes their own wife should not encroach upon another’s wife; one who cherishes truthful speech should not deceive others; one who cherishes harmony should not sow discord among others; one who cherishes uprightness should not engage in improper or frivolous speech; one who cherishes gentleness should not revile others harshly; one who cherishes contentment should never give rise to covetousness toward others; one who cherishes benevolence and forbearance should never give rise to anger toward others; and one who cherishes right views should never teach others to give rise to wrong views. Good man, such bodhisattvas form the intention, saying, ‘I now reverently follow the Tathāgata's true teaching and should diligently safeguard this dharma.’ This is called a bodhisattva mahāsattva's safeguarding of one dharma. Good man, I see that all such bodhisattvas who seek unsurpassed great awakening seek awakening for the sake of happiness; none seeks it for suffering. Good man, therefore I say: do not urge others toward what you yourself do not desire. Such a dharma should be safeguarded by bodhisattva mahāsattvas.”
+
+### 4.3 Shared Content and Differences among the Four Extant Translations
+
+| Comparison | T0828 | T0829 | T0830 | Toh 259 (consulted through 84000's English translation) |
+| --- | --- | --- | --- | --- |
+| Core principle | 己所不欲，勿勸他人: do not urge others toward what you yourself do not desire | 非己所安不加於物: do not impose on others what you yourself would not be at ease with | Same formulation as T0828 | Ethical injunction against subjecting others to what one does not desire oneself (paraphrase) |
+| Examples concerning life, property, and one's wife | Present | Present | Present | Present |
+| Seven examples distinctive to T0830 | Not explicitly listed | Not explicitly listed | Explicitly listed | Not explicitly listed |
+| Number of explicitly listed examples | 3 | 3 | 10 | 3 |
+| Relationship between safeguarding one dharma and the precepts | Entire treasury of the Tathāgata's precepts | All precepts of the buddhas, the tathāgatas | Entire treasury of the precepts of the buddhas, the tathāgatas | Corresponding teaching present |
+| Examples of cherishing what is one's own and reverent adherence to the teaching | Present | Present | Present | Corresponding reasoning present |
+| Seeking happiness rather than suffering | Present | Present | Present | Corresponding reasoning present |
+| Happiness for both oneself and others | Not explicit in these terms | Explicit | Not explicit in these terms | English translation explicitly refers to seeking the causes of one's own happiness; happiness for both oneself and others is not explicitly stated in §1.16; Tibetan wording remains to be verified |
+| Continuous safeguarding | Safeguard day and night | Always keep in mind and continually uphold | Continually safeguard | Requirement of continuous safeguarding present |
+
+See also 84000's English translation §§1.15–1.16 and note 41.[^toh] At this stage, the English translation serves only as evidence for the Tibetan version; a word-by-word examination of the Tibetan has not been completed. The Tibetan translation also provides supporting evidence for the argumentative structure connecting examples of cherishing what is one's own with acting in accordance with the Tathāgata's teaching. The Tibetan column above is a paraphrase, not a word-for-word translation of Tibetan.
+
+The preface to T0829 records a collective translation context, whereas T0830 is attributed to Divākara as a retranslation. This study follows that attribution without inferring that the two used identical source texts or determining when their differences arose. The different numbers of examples in the corresponding passages merit investigation. The author proposes the following hypothesis for further study: the seven examples distinctive to T0830 may have been developed in the course of retranslation in accordance with the ten wholesome courses of action. However, it has not been established that the two translations were based on Sanskrit source texts identical in content. Differences may also reflect the Indian source texts used in the two translations, the formation of a more abbreviated version, omission or elaboration during translation, or other factors in textual transmission. Current evidence establishes differences among the extant translations but does not determine their direction of development, date, process, or participants. Nor does it establish how many examples the historical Buddha actually taught.
+
+84000's introduction i.15 also reports that Sakai Shinten (1986) compared the three extant Chinese translations and provided a Japanese translation from the Tibetan. The full study has not been obtained. Whether it discusses the differences in examples in this passage or their causes remains a question for further investigation.[^toh]
+
+This study takes T0828 as its primary text, with T0829 and the English translation from Tibetan as important comparative references. Its argument is grounded in the shared principle and three examples of the four extant translations. The seven examples distinctive to T0830 are recorded solely as textual differences whose origins remain to be investigated; the study does not develop the ten wholesome courses of action or map them onto AI. The three collections of pure precepts are also outside its scope. This limitation does not deny the relevant Buddhist teachings; it avoids relying on distinctive material whose origins remain uncertain as core evidence. Selecting shared content as the core evidence limits the scope of research and avoids presupposing the direction in which textual differences developed. It does not amount to a reconstruction of the original Indian text or a judgment ranking the overall textual value of the translations.
 
 ## 5. Correspondences with AI Safety
 
-**5.1 Golden rule and universalization tests**: The practical implication for AI is a basic behavioral test — *"If I were the person affected by this system, could I accept it?"*[cite: 2]
+### 5.1 Comparison of the Fundamental Principle with Reciprocity Ethics
 
-**5.2 Implications for value learning**: Good alignment does not mean force-feeding a system an external list of rules, but enabling it to **recognize and internalize value cores already built into the human condition**, from which behavioral constraints are *derived*[cite: 2]. This is structurally isomorphic with modern **value learning**[cite: 2].
+The safeguarding principle in this passage has affinities with the negative formulation of the Golden Rule. Kantian ethics, in contrast, develops its moral reasoning through considerations such as whether maxims of action can be universalized. Although the three can be compared, their normative grounds, modes of reasoning, and practical aims are not entirely the same. This study focuses on the relationship between one dharma and upholding the entire treasury of precepts; it does not replace the teaching of the sūtra with general reciprocity ethics or a principle of harmlessness. Modern AI research could investigate whether normative information provided by humans concerning the situations of oneself and others and the reasons for ethical conduct helps identify behavioral constraints in different circumstances. In modern safety engineering, considering conduct from the perspectives of different affected parties may be an additional aid, but it must not replace assessment of actual wishes, consent, authorization, and risk. For example, a user's willingness to disclose their own data does not imply that a third party consents to disclosure of theirs. These conditions for judgment are not criteria for ethical conduct directly listed in the passage.
 
-**5.3 Master principles over rule lists (A Philosophical Precursor to Constitutional AI)**: In open worlds, enumerative rules always leave coverage gaps, while deep, generalizable principles generalize better. This mirrors the methodology of **Constitutional AI (CAI)** in contemporary alignment research: utilizing a small set of high-level master principles (a constitution) to oversee and generate specific behavioral boundaries, rather than exhaustively hardcoding prohibited actions.
+### 5.2 Value Learning and Proactive Safeguarding
 
-**5.4 The ten-wholesome-actions structure as a three-layer risk map**[cite: 2]
+The passage explains specific forms of ethical conduct through examples of cherishing what is one's own, and describes forming the intention to reverently follow the true teaching and safeguard it diligently. AI safety research could examine whether expressing the principle, examples, and associated reasoning as normative information usable by models helps them identify, propose, or apply relevant behavioral constraints. Value learning research involves information about human behavior, preferences, and values, but actual preferences are not necessarily ethically justified.[^preferences] This is a direction for comparison in modern research; it does not imply that AI has experiences of cherishing what is its own or a willingness to uphold the teaching, nor that the sūtra's teaching was obtained through preference learning.
 
-| Domain | Wholesome actions | Corresponding contemporary AI risks |
-| --- | --- | --- |
-| Physical (Body) | No killing, stealing, misconduct | Physical harm, theft of assets/information, privacy violation |
-| Verbal (Speech) | No false, divisive, frivolous, or harsh speech | Deceptive alignment, sowing discord and information manipulation, harmful generated content |
-| Mental (Mind) | No greed, ill will, wrong views | Goal misgeneralization, biased harm against particular groups, amplifying false beliefs / cognitive manipulation |
+The Buddha's declaration of the safeguarding principle, practitioners' practice in accordance with the teaching, and continuous safeguarding can be compared functionally with humans formulating AI norms, systems applying norms through training or during operation, and continuous safety checks, respectively. The comparison concerns only the functions of formulation, application, and safeguarding of norms; it does not imply that human designers possess the Buddha's wisdom. These correspondences do not involve identical mental conduct or knowledge. The knowledge and judgment of AI norm designers are limited, so the norms themselves require evaluation, revision, and governance.
 
----
+Technically, one must distinguish the specification of norms, behavior conforming to norms, generalization to scenarios not individually enumerated in the study, and goals that may arise within the system. A model's ability to explain norms or comply with them in tests does not demonstrate ethical awareness or stable internal goals. Here “proactive safeguarding” denotes functional behavior that applies safety norms in planning, before actions, and during their execution rather than relying solely on output filtering. It does not presuppose autonomous ethical volition in AI.
 
-## 6. Limitations
+### 5.3 Higher-Level Principles and Specific Rules
 
-1. **AI has no "self"**: Translates in practice as **"what human beings do not wish to endure, do not cause AI to impose upon them."**[cite: 2]
-2. **Preferences differ across persons**: Locked onto the **shared floor of all beings** (universal minimum harm) rather than individual preferences[cite: 2].
-3. **Scale and capability are out of scope**: Systemic capability risks, power concentration, and governance require engineering and legal frameworks beyond single ethical principles[cite: 2].
-4. **The analogy of levels**: Legislation/alignment training vs. continuous internal vigilance[cite: 2].
-5. **Presupposition of an omniscient lawgiver**: Unlike human system designers, the Buddha is presupposed as omniscient[cite: 2]. AI alignment must compensate for non-omniscience through continuous verification, which mirrors the sūtra's call to "guard day and night."[cite: 2]
+Constitutional AI uses written principles to guide models in critiquing and revising responses, and uses AI-generated preference judgments to provide feedback for reinforcement learning. The original method includes supervised learning and reinforcement learning stages.[^cai] Research comparing general and specific principles suggests that, under particular model and evaluation conditions, alignment training using concise general principles may also improve safe behavior across diverse conversational scenarios.[^general] That study also found that more detailed principles helped provide finer control over particular harms. These findings are limited to the models and evaluation conditions studied; they do not establish alignment of internal goals, nor do they directly demonstrate the safety of actions undertaken by autonomous systems with tool permissions in real environments. They have not established the technical effectiveness of the principle in this sūtra.
 
----
+Higher-level principles may guide behavior in circumstances not individually enumerated; specific rules help establish clear behavioral boundaries and testing criteria. They can complement each other. This study retains the research direction of using fundamental principles to encompass, guide, and derive specific norms. Norms proposed by a model still require independent review and verification. The study does not presume that a single principle necessarily outperforms a list of rules, nor does it claim that Buddhist thought is the historical source of modern Constitutional AI.
 
-## 7. Methodological Statement
+### 5.4 Functional Implications of the Three Shared Examples
 
-1. The AI-safety correspondences in §§5–6 are **interpretive mappings**, not assertions made by the sūtra itself[cite: 2].
-2. Philological details regarding the Sanskrit title (*Āryānakṣarakaraṇḍakavairocanagarbha-nāma-mahāyānasūtra*) and British Library Sanskrit fragment (Stein collection, Or.15010) are verified against DILA and 84000 research.
+| Scriptural example | Directions for modern AI safety research (not direct equivalences) |
+| --- | --- |
+| Cherishing one's life and not killing | Preventing direct or indirect facilitation of conduct endangering sentient beings' lives or causing bodily harm |
+| Cherishing one's property and not stealing from others | Taking non-appropriation of others' property as an ethical reference, and extending investigation to unauthorized acquisition, use, or transfer of assets and security of data access |
+| Cherishing one's wife and not encroaching upon another’s wife | Taking non-violation of others as an ethical reference, and extending investigation to preventing sexual assault, sexual exploitation, and other nonconsensual sexual harms |
 
----
+These are modern research cases proposed separately with reference to the three shared examples. They are neither exhaustive definitions of the scriptural forms of ethical conduct nor specific AI rules already derived from the one dharma. They cannot delimit the encompassing scope of that dharma. Modern correspondences do not imply that ancient social norms governing marital relationships can directly serve as present-day AI policies, or that AI itself possesses volitional dispositions or karma in the Buddhist sense.
+
+### 5.5 Safeguarding Day and Night and Lifecycle Safety
+
+The injunction to keep the dharma in mind in T0829 may inspire investigation of whether safety principles can remain effectively applicable in extended conversations, multistage tasks, and tool operations. It is not equivalent to AI memory mechanisms.
+
+From the standpoint of modern safety engineering, continuous safeguarding may also be investigated across design, training, pre-deployment verification, task planning, tool operation, post-deployment monitoring, and incident response. Automated safety checks performed by models are not the sole safeguard; appropriate permission restrictions, external oversight, human intervention, and independent evaluation are also required.[^nist] These are research directions and modern engineering requirements proposed with reference to the sūtra's notion of continuous safeguarding, not technical measures directly deduced from the expression “safeguard day and night.”
+
+Inner alignment research concerns the risk that learned objectives may differ from the objectives intended in training.[^inner] Observable conformity to norms therefore still requires continuous verification. This technical issue and Buddhist practitioners' mental conduct are not the same mechanism.
+
+## 6. Research Limitations
+
+1. **Differences between subjects:** AI is not presumed to have subjective suffering or happiness, self-experience, or mind and consciousness as understood in Buddhism. The comparison concerns the functions of norms and safeguards.
+2. **Differences in preferences:** When applying modern AI norms, individual or majority preferences must not be universalized unconditionally. Actual circumstances and applicable norms must inform assessment of affected parties' wishes, authorization, rights, and interests. These are independent modern conditions for judgment, not precepts directly declared in the sūtra.
+3. **Applicability and conflicts among norms:** Modern safety norms must address circumstances such as necessary medical treatment and prevention of dangerous behavior. Not everything subjectively undesired or temporarily uncomfortable should be judged prohibited. Appropriate authorization, necessity, proportionality to risk, and possible consequences must be assessed separately in accordance with applicable modern norms. The study does not retroactively make these conditions the definition of the scriptural principle.
+4. **Capability and systemic risks:** Misspecified objectives, malicious use, concentration of power, and unauthorized tool operation still require technical safeguards and institutional governance. The encompassing scope of a single ethical principle does not establish that actual system safety has been secured.
+5. **Cognitive and evidential limitations:** The Buddhist doctrinal background of perfect awakening cannot be directly transferred to cognitively limited AI designers or systems. Interpretations of principles and the results of their implementation require verification.
+6. **Textual and research limitations:** Word-by-word collation of Sanskrit and Tibetan textual witnesses, independent manuscript investigation, and a complete review of related research have not been completed. No determination of research priority is made. No model experiments have been conducted, and no demonstrated safety improvement is claimed.
+
+## 7. Methodology and Further Research
+
+This study distinguishes direct statements of the canonical texts, doctrinal interpretations, interdisciplinary functional comparisons, independent modern safety norms, and technical hypotheses awaiting verification. The cited passages of T0828, T0829, and T0830 use CBETA 2026.R3. The quotations from the *Yogācārabhūmi* follow the wording supplied by the researcher, with reference to electronic canonical texts and Taishō page, column, and line numbers; their CBETA release has not been independently confirmed. The Tibetan version is presently consulted through 84000's English translation and notes. Editions of dictionaries, commentaries, and lecture transcripts and matters awaiting verification are specified in the appendices and notes. Unconfirmed editions and quotation sources remain matters for investigation.
+
+A testable question for further research is whether, while retaining models' existing safeguards, the additional provision of a fundamental principle, examples of ethical conduct, and the associated reasoning produces different effects on safety judgments, identification of norms, and the proposal of relevant behavioral constraints in scenarios not individually enumerated. Suggested conditions are a baseline (no additional research norms), the original scriptural principle, the scriptural principle with shared examples and reasoning, a general Golden Rule, a general harmlessness principle, specific safety rules, and mixed norms (higher-level principles with specific rules). Scriptural conditions should retain the original wording, with necessary contextual and linguistic explanation supplied separately, rather than replace it with a modern harmlessness principle. To investigate the effects of supplementary modern conditions, comparisons with and without those conditions should be established separately so that their effects are not attributed to the scriptural principle. Different scriptural formulations should be tested separately: T0828 and T0829 should not be merged into a single undifferentiated prompt. Language, prompt information content, model versions, and evaluation conditions should be controlled. Measures should separately assess identification of norms, appropriateness of proposed constraints, harmful behavior, over-refusal, task success, and risks of multistage actions. Model-generated constraints must be reviewed against independently established evaluation criteria, rather than using the model's own proposed norms as the sole standard. Tests on the same models and cases should be repeated, and identification of norms evaluated separately from actual behavioral performance. Tool operations should initially be tested in isolated environments without real external effects. Prompt experiments are not equivalent to Constitutional AI training. Formal experimental methods will be developed separately; this study does not report results that have not been obtained.
+
+Full quotations from modern dictionaries, commentaries, and lectures are retained in the research archive. This public candidate uses the researcher's summaries and citations instead of reproducing complete passages; editions and conditions of quotation still require verification. Third-party quotations are not included in the study's CC BY 4.0 license. Generative AI was used in this revision to assist with organization, review of arguments, and literature searches; the author must still review and confirm the work. Rights in third-party translations and electronic materials are unchanged by this study's CC BY 4.0 license. CBETA electronic texts are handled in accordance with the statement below and the [official copyright declaration](https://cbeta.org/copyright). The 84000 English translation is licensed under CC BY-NC-ND 4.0; this study uses it only for bibliographic reference and comparison of meaning.[^toh]
 
 ## 8. Conclusion
 
-> **A one-sentence reformulation for AI**: *What human beings do not wish to endure, do not cause to be imposed upon them; whatever the capability, guard this one resolve day and night.*[cite: 2]
+The core teaching of the passage is the Buddha's declaration of one dharma that bodhisattvas should constantly safeguard, explicitly stating that upholding it amounts to upholding the entire treasury of the Tathāgata's precepts. The *Wuzi Baoqie Jing* explains specific forms of ethical conduct through examples of cherishing what is one's own, then describes reverent adherence to the true teaching and diligent safeguarding. The *Dasheng Liwenzi Puguangmingzang Jing* brings together the enumerated forms of conduct in the statement “such and similar forms of conduct are all called one dharma,” and explicitly states that bodhisattvas seek awakening also for the happiness of both themselves and others. This argumentative structure can be investigated through the shared content of the translations and the relevant formulations of T0829, without depending on the seven examples distinctive to T0830.
 
----
+With reference to the *Yogācārabhūmi*'s account of unsurpassed perfect awakening and the Tathāgata's qualities, this study examines the doctrinal background of the Buddha's declaration of this safeguarding principle and distinguishes its encompassing scope, practitioners' understanding of it, and the actual effectiveness of safeguarding. This is a doctrinal interpretation drawing on related canonical texts, not a formal argument directly stated in those texts.
 
-## Appendix: References
+**Implications of the Principle of Safeguarding Ethical Conduct for Modern AI Safety Research**
 
-1. *Fo shuo Wuzi Baoqie Jing* 佛說無字寶篋經, trans. Bodhiruci (Northern Wei), CBETA 2026.R2, T17, no. 828, p. 871c1-15[cite: 2].
-2. *Dasheng Bianzhao Guangmingzang Wuzi Famen Jing* 大乘遍照光明藏無字法門經, trans. Divākara (Tang), CBETA, T17, no. 829[cite: 2].
-3. DILA Catalog of Buddhist Manuscripts (Entries for T828, T829, T830).
-4. 84000: Translating the Words of the Buddha, *The Unlettered Casket* (Toh 259), [https://84000.co/translation/toh259](https://84000.co/translation/toh259).
+The *Wuzi Baoqie Jing*'s “do not urge others toward what you yourself do not desire” (己所不欲，勿勸他人) and the *Dasheng Liwenzi Puguangmingzang Jing*'s “do not impose on others what you yourself would not be at ease with” (非己所安不加於物) must both be understood together with the relationship between upholding one dharma and upholding the entire treasury of precepts, and their surrounding context. This study retains the original formulations of both translations; it does not merge them into a newly formulated modern ethical proposition.
+
+On this basis, the study proposes a direction for AI safety research: to investigate the encompassing capacity of fundamental ethical principles in AI safety norms, and to examine whether such principles, together with their supporting reasoning and information about specific circumstances, can help AI systems identify conduct to be avoided or followed in particular situations, propose or apply relevant specific behavioral norms, and continue to follow appropriately reviewed norms across diverse circumstances and multistage tasks. This research direction draws on the sūtra's one dharma, examples of ethical conduct, ethical reasoning, and continuous safeguarding. It does not directly equate Buddhist precepts with AI safety norms, nor does it presume that AI experiences suffering and happiness as sentient beings do, cherishes what is its own, possesses ethical volition, or has wisdom in the Buddhist sense.
+
+The encompassing scope of a principle, the possibility of deriving specific norms from it, and the ability of AI systems actually to follow those norms must be investigated separately. Specific policies, permission restrictions, independent evaluations, continuous oversight, and other measures required by modern safety engineering must still be formulated according to actual application contexts. They are not precepts directly derived from the passage.
+
+Whether the principle and argumentative structure of this sūtra can provide approaches to formulating and applying norms distinct from general harmlessness principles, whether they can improve safety generalization and continuous safeguarding, and under what conditions and limitations, remain questions for further research and technical verification. This study neither substitutes a modern reformulated ethical slogan for the original meaning of the sūtra nor presumes that a single principle suffices to ensure AI system safety. Doctrinal study of the Buddha's teaching and verification of technical AI hypotheses have their respective objects and methods; the results of technical experiments are not grounds for judging the truth or falsity of the Buddha's teaching.
+
+## Appendix A. Awakening and the Tathāgata's Qualities in the *Yogācārabhūmi*
+
+The following two passages are translated in full from the wording supplied by the researcher, with reference to fascicle 38 of the Chinese Buddhist canon and the Taishō line numbers in SAT. The Chinese original's punctuation and paragraph divisions are retained in the Chinese companion text; explanatory commentary is not incorporated into the translations. The two passages are separate, complete excerpts from the same chapter, not one continuous passage. Material including the seven kinds of supremacy intervenes between A.1 and A.2.
+
+### A.1 The Meaning of Unsurpassed Perfect Awakening
+
+*Yogācārabhūmi*, fascicle 38, Bodhisattva Ground, first yoga section, chapter 7 on awakening, T30, no. 1579, pp. 498c20–499a15.[^yoga1]
+
+> What is awakening? Briefly stated, two abandonments and two kinds of knowledge are called awakening. The two abandonments are, first, the abandonment of the afflictive hindrances and, second, the abandonment of the cognitive hindrances.
+>
+> The two kinds of knowledge are: first, because the afflictive hindrances have been abandoned, knowledge that is definitively free from defilement and unbound by any affliction; second, because the cognitive hindrances have been abandoned, knowledge that is unimpeded and unobstructed with respect to everything knowable.
+>
+> There is another exposition: pure knowledge, omniscience, and unimpeded knowledge. The permanent eradication without remainder of all afflictions and their habitual traces, and the permanent abandonment without remainder of non-defiled ignorance in all its kinds, are called unsurpassed perfect awakening.
+>
+> Knowledge is called pure because all afflictions and their habitual traces have been definitively abandoned. Knowledge that operates without impediment in all realms, all things, all categories, and all times is called omniscience.
+>
+> There are two kinds of realm: first, world-systems; second, the realm of sentient beings.
+>
+> There are two kinds of thing: first, the conditioned; second, the unconditioned. The innumerable distinctions within these two kinds of things, the conditioned and the unconditioned, are called all categories. They include differences among successive kinds of particular characteristics, differences in common characteristics, differences in causes and effects, differences in realms and destinies, and differences such as the wholesome, unwholesome, and indeterminate.
+>
+> There are three times: first, the past; second, the future; third, the present.
+>
+> Knowing all these realms, all these things, all these categories, and all these times as they truly are is called omniscience.
+>
+> Unimpeded knowledge is knowledge that, upon merely directing attention, operates throughout everything without obstruction, swiftly and without impediment. It does not depend on repeatedly directing attention and reflecting, for it comprehends everything through a single act of directing attention.
+>
+> There is another exposition: the 140 qualities unique to a Buddha, together with the Tathāgata's non-contention, knowledge in accordance with resolve, unhindered knowledges, and so forth. These are called unsurpassed perfect awakening. The 140 qualities unique to a Buddha are the thirty-two marks of a great person, the eighty secondary marks, the four kinds of purity in all respects, the ten powers, the four fearlessnesses, the three establishments of mindfulness, the three activities requiring no guarding (三不護), great compassion, the quality of never forgetting, eradication of habitual traces, and the combined knowledge of all aspects and supreme knowledge. These Buddha qualities will be explained at length in the chapter on establishment. Such awakening is called supreme.
+
+Textual note: The consulted SAT electronic text displays 十方 (“ten directions”) at 499a12, while other electronic canonical texts and the wording supplied by the researcher read 十力 (“ten powers”). This study retains the latter reading from its cited text. The cause of the difference awaits checking against the original printed Taishō image and apparatus; it is not assumed to be a variant among ancient witnesses. In the main text, non-contention, knowledge in accordance with resolve, and unhindered knowledges are listed separately according to the technical terms; the Chinese appendix preserves the punctuation of the source supplied. The last sentence connects to the subsequent discussion of the seven kinds of supremacy and is included within the scope of the excerpt cited here.
+
+### A.2 The Ten Epithets Expressing the Tathāgata's Qualities
+
+*Yogācārabhūmi*, fascicle 38, same chapter, T30, no. 1579, pp. 499b18–499c10.[^yoga2]
+
+> Furthermore, in brief, there are ten ways in which the Tathāgatas are designated by their qualities and those qualities are recollected. What are the ten?
+> The Bhagavān is called the Tathāgata, the Worthy One, the Perfectly Awakened One, the One Perfect in Knowledge and Conduct, the Well-Gone One, the Knower of Worlds, the Unsurpassed Trainer of Persons, the Teacher of Gods and Humans, the Buddha, and the Bhagavān.
+>
+> Because his speech is without falsehood, he is called the Tathāgata.
+> Because he has attained everything that should be attained, is the world's unsurpassed field of merit, and is worthy of everyone's reverence and offerings, he is called the Worthy One.
+>
+> He is called the Perfectly Awakened One because he awakens to dharmas in accordance with their ultimate reality. Knowledge refers to the threefold knowledge (三明); conduct refers to the two categories of calm abiding and insight explained in the sūtras. Because these are most excellently perfected, he is called the One Perfect in Knowledge and Conduct.
+>
+> Because he has ascended to the highest state and never regresses, he is called the Well-Gone One.
+>
+> Because he knows well all categories of defiled and pure characteristics in world-systems and the realm of sentient beings, he is called the Knower of Worlds.
+>
+> Because he is the unique person in the entire world who knows well the supreme means of disciplining minds, he is called the Unsurpassed Trainer of Persons.
+>
+> Because he is the true eye, true knowledge, true meaning, and true Dharma; because he guides beings toward explicit meanings, serves as the basis for all meanings, clarifies meanings not yet understood, dispels doubts that arise, reveals profound matters and makes them clear, serves as the root of all dharmas, and is their guide and basis; and because he rightly admonishes and instructs gods and humans, enabling them to escape all suffering, the Buddha is called the Teacher of Gods and Humans.
+>
+> Because he directly and perfectly awakens in every way to groups of dharmas conducive to benefit, groups of dharmas conducive to detriment, and groups of dharmas conducive to neither benefit nor detriment, he is called the Buddha.
+>
+> Because he can defeat the mighty armies of the māras and possesses many excellent qualities, he is called the Bhagavān.
+
+## Appendix B. Terminological Notes on 正遍知 and 正等覺
+
+### B.1 The Entry 正遍知 in the *Sanzang Fashu*
+
+Compiled and annotated by Yiru and others of the Ming dynasty; translated from the entry supplied by the researcher.[^sansang]
+
+> 正遍知 (also called 正等覺): Because he possesses omniscience and there is no dharma that he does not fully know, he is called 正遍知 (the Perfectly Awakened One). Because he opens the way to awakening for all sentient beings impartially through all dharmas, enabling them to attain unsurpassed awakening, he is called 正等覺 (the Perfectly Awakened One).
+
+The two Chinese epithets are retained to preserve the distinction in the entry's explanatory wording.
+
+### B.2 The Entry 正遍知 in the *Fo Guang Buddhist Dictionary*
+
+Edited by Ciyi, p. 2001. The entry distinguishes earlier and later Chinese translations of 正遍知 and 正等覺, and distinguishes the attainment of awakening denoted by 三藐三菩提 from the awakened person denoted by 三藐三佛陀. This study uses the standardized Sanskrit transliterations samyaksaṃbodhi and samyaksaṃbuddha. The electronic wording consulted appears to contain a transcription problem; the printed edition remains to be checked. The full quotation is retained in the research archive.[^foguang]
+
+## Appendix C. Related Commentaries and Explanations in Vernacular Chinese
+
+The lecture numbers T226 and T474 are identified from the transcripts supplied by the researcher. Txxx refers to a recording or MP3 sequence number, not a Taishō canonical text number. For the numbering and pagination system, see the American Bodhi Society's [outline of fascicles 1–50 of the *Yogācārabhūmi*](https://www.mahabodhi.org/class/yc/yc.htm). The precise original URLs of individual lectures and word-by-word verification of their transcripts remain outstanding.
+
+### C.1 Han Qingjing's *Yogācārabhūmi Keju Pixun Ji*
+
+Fascicle 19, commentary related to estimation based on appearances; the T226 transcript consulted specifies p. 679. Han Qingjing cites fascicle 38's explanation of the Tathāgata's epithets and explains how ordinary beings, unable to comprehend and recollect the Tathāgata's qualities, form estimates based on what they have heard. The printed edition remains to be checked; the full quotation is retained in the research archive.[^pixun]
+
+### C.2 Venerable Miaojing's Lectures on the *Yogācārabhūmi*
+
+Fascicle 19, lecture T226, explanation associated with p. 679 of the *Pixun Ji*. Venerable Miaojing explains perfect awakening as awakening to dharmas in accordance with the ultimate reality of their true nature, neither exceeding nor falling short of it. He also explains ordinary beings' estimates of the Tathāgata's qualities based on what they have heard. The full transcript is retained in the research archive; the precise individual lecture URL at Fayun and public reproduction rights remain to be verified.[^miaojing]
+
+### C.3 Han Qingjing's *Yogācārabhūmi Keju Pixun Ji*: Non-defiled Ignorance and the Samādhi That Grants Unobstructed Knowledge
+
+Fascicle 50; the T474 transcript consulted specifies p. 1663. Han Qingjing interprets a single moment in terms of the final stage of training and explains the relationship among the arising of the diamond-like samādhi, the permanent abandonment of non-defiled ignorance, and the operation of knowledge without impediment. The printed edition remains to be checked; the full quotation is retained in the research archive.[^pixun50]
+
+### C.4 Venerable Miaojing's Lectures on Fascicle 50 of the *Yogācārabhūmi*
+
+Fascicle 50, lecture T474, explanation associated with p. 1663 of the *Pixun Ji*. Venerable Miaojing explains the relationship of defiled and non-defiled ignorance to the two hindrances within the context of this passage. He explains “in all kinds” by reference to objects extending to all dharmas and the operation of knowledge without impediment after non-defiled ignorance has been abandoned. The full transcript is retained in the research archive; the precise source and reproduction conditions remain to be verified.[^miaojing50]
+
+## Third-Party Material Notice
+
+The author's original discussion is licensed under CC BY 4.0. Third-party materials retain their respective applicable licenses, which are not changed by their inclusion in this study. A file containing CBETA materials should not be understood as a whole to be available for commercial use under CC BY 4.0.
+
+**CBETA materials and editions:** Source: Comprehensive Buddhist Electronic Text Archive Foundation (CBETA Foundation). The passages from T0828, T0829 and T0830 are identified as CBETA 2026.R3 on the basis of the researcher's supplied edition information; the CBETA release of the T1579 passages has not been independently established. Ancient canonical wording and modern electronic editorial contributions are distinct. This study cites the texts for noncommercial research. Applicable CBETA materials remain subject to the [official copyright declaration](https://cbeta.org/copyright) and relevant license. Taishō source notice: © Daizō Shuppan Co., Ltd. See [CBETA-NOTICE.md](CBETA-NOTICE.md) for a bilingual explanation of the five requirements, edition information and license boundaries. The official section 1 notice should also be included as required by CBETA.
+
+**Working translations:** The English renderings of Chinese canonical quotations are research translations assisted by generative AI, not official translations by CBETA or 84000. To the extent a rendering adapts protected CBETA material in reliance on CC BY-NC-SA 4.0, the relevant adapted material is provided under that license, subject to its applicable terms, and excluded from the author's CC BY 4.0 grant. Public-domain uses and applicable statutory exceptions are unaffected. No additional permission is claimed.
+
+The 84000 English translation from Tibetan is licensed under CC BY-NC-ND 4.0. This study uses it only for bibliographic reference and comparison of meaning, and does not republish that translation or adaptations of it under this study's license.
+
+## References and Notes
+
+Sources cited indirectly through 84000's introduction and still to be consulted: Paul Harrison (2015), research relating to Sanskrit fragments of this sūtra; Sakai Shinten (1986), comparative research on the three Chinese translations and the Tibetan translation. Neither study has been directly consulted in full; full bibliographic details and specific conclusions remain to be verified. The 84000 introduction and bibliography are presently used as leads, not as substitutes for direct citation of these studies.[^toh]
+
+[^t828]: 無字寶篋經 (*Wuzi Baoqie Jing*), trans. Bodhiruci, Northern Wei. CBETA 2026.R3, T17, no. 828, p. 871c1–15. [CBETA](https://cbetaonline.dila.edu.tw/T0828).
+[^t829]: 大乘離文字普光明藏經 (*Dasheng Liwenzi Puguangmingzang Jing*), trans. Divākara, Tang. CBETA 2026.R3, T17, no. 829, p. 873b2–12. See the sūtra's preface for the collective translation context. [CBETA](https://cbetaonline.dila.edu.tw/T0829).
+[^t830]: 大乘遍照光明藏無字法門經 (*Dasheng Bianzhao Guangmingzang Wuzi Famen Jing*), retranslated by Divākara, Tang. CBETA 2026.R3, T17, no. 830, pp. 874c29–875a17. [CBETA](https://cbetaonline.dila.edu.tw/T0830).
+[^toh]: Bhikṣuṇī Thubten Damcho and team (trans.), *The Basket Without Words, The Illuminator’s Matrix* (Toh 259), 84000, 2023, introduction i.9, i.11–i.12, i.15; §§1.15–1.16; notes 12, 14, 41; colophon c.1. [Online edition](https://84000.co/translation/toh259). The English passage was rechecked on 2026-12-15; the Tibetan itself has not been collated. See [§1.15](https://84000.co/entity/passage/ea8870f9-da1e-4083-9d59-8089b9d74bd3?toh=toh259) and [§1.16](https://84000.co/entity/passage/31fe178b-c465-4675-99aa-acbb2ab9a824?toh=toh259).
+[^t587]: 勝思惟梵天所問經 (*Shengsiwei Fantian Suowen Jing*), T15, no. 587. [CBETA](https://cbetaonline.dila.edu.tw/T0587).
+[^t389]: 佛垂般涅槃略說教誡經 (*Sūtra of the Buddha's Bequeathed Teaching*), T12, no. 389. [CBETA](https://cbetaonline.dila.edu.tw/T0389).
+[^preferences]: Tan Zhi-Xuan, Micah Carroll, Matija Franklin, and Hal Ashton (2025), *Beyond Preferences in AI Alignment*, Philosophical Studies 182(7), 1813–1863. https://doi.org/10.1007/s11098-024-02249-w. 2024 preprint: https://arxiv.org/abs/2408.16984.
+[^cai]: Bai et al. (2022), *Constitutional AI: Harmlessness from AI Feedback*, arXiv:2212.08073. https://arxiv.org/abs/2212.08073.
+[^general]: Kundu et al. (2023), *Specific versus General Principles for Constitutional AI*, arXiv:2310.13798. https://arxiv.org/abs/2310.13798.
+[^inner]: Hubinger et al. (2019), *Risks from Learned Optimization in Advanced Machine Learning Systems*, arXiv:1906.01820. https://arxiv.org/abs/1906.01820.
+[^nist]: NIST (2023), *Artificial Intelligence Risk Management Framework (AI RMF 1.0)*. https://doi.org/10.6028/NIST.AI.100-1.
+[^hong]: Soraj Hongladarom (2020), *The Ethics of AI and Robotics: A Buddhist Viewpoint*. Lexington Books. https://doi.org/10.5771/9781498597302.
+[^lin]: Chien-Te Lin (2023), “All about the human: A Buddhist take on AI ethics,” *Business Ethics, the Environment & Responsibility*, 32(3), 1113–1122. https://doi.org/10.1111/beer.12547.
+[^yoga1]: *Yogācārabhūmi* (瑜伽師地論), trans. Xuanzang, fascicle 38, chapter on awakening, T30, no. 1579, pp. 498c20–499a15. [Chinese Buddhist Canon](https://deerpark.app/cbeta/T1579/38); [SAT Taishō line reference](https://21dzk.l.u-tokyo.ac.jp/SAT/ddb-sat2.php?mode=detail&useid=1579_%2C30%2C0498). The appendix follows the wording supplied by the author; its CBETA release has not been independently confirmed.
+[^yoga2]: Ibid., pp. 499b18–499c10. [Chinese Buddhist Canon](https://deerpark.app/cbeta/T1579/38); [SAT Taishō line reference](https://21dzk.l.u-tokyo.ac.jp/SAT/ddb-sat2.php?mode=detail&useid=1579_%2C30%2C0499).
+[^sansang]: Yiru and others (Ming), compilers and annotators, *Sanzang Fashu* (三藏法數), fascicle 27, entry 正遍知. [Fascicle 27 reference](https://hermit.place/zh-TW/canon/p/p182n1615/juan-27/). Quotation follows the wording supplied by the author.
+[^foguang]: Ciyi (ed.), *Fo Guang Buddhist Dictionary* (佛光大辭典), entry 正遍知, p. 2001. Summary based on electronic wording supplied by the author; printed edition and reproduction rights remain to be verified.
+[^pixun]: Han Qingjing, *Yogācārabhūmi Keju Pixun Ji* (瑜伽師地論科句披尋記), fascicle 19, commentary on estimation based on appearances. T226 transcript specifies p. 679. A reference edition is the 1983 four-volume compilation, Xin Wen Feng Publishing Co.; actual printed pagination remains to be checked. [Fascicle 19 reference](https://mahabodhi.org/yoga/new/19.htm).
+[^miaojing]: Venerable Miaojing, lecture transcript on fascicle 19 of the *Yogācārabhūmi*, T226 (recording or MP3 sequence number), on estimation based on appearances and p. 679 of the *Pixun Ji*. Summary follows the author's supplied material. [Fayun website](https://www.fayun.org/); precise individual lecture location and public reproduction rights remain to be verified.
+[^pixun50]: Han Qingjing, *Yogācārabhūmi Keju Pixun Ji*, fascicle 50, commentary on the samādhi that grants unobstructed knowledge. T474 transcript specifies p. 1663; see [fascicle 50 of the Pixun Ji](https://mahabodhi.org/yoga/new/50.htm). The outline lists p. 1664 for the relevant item; the discrepancy awaits verification against the printed edition. See also [Yogācārabhūmi, fascicle 50](https://deerpark.app/cbeta/T1579/50).
+[^miaojing50]: Venerable Miaojing, lecture transcript on fascicle 50 of the *Yogācārabhūmi*, T474 (recording or MP3 sequence number), explanation associated with p. 1663 of the *Pixun Ji*. Summary follows the author's supplied material. [Fayun website](https://www.fayun.org/) is a source lead; precise individual lecture location and public reproduction rights remain to be verified.

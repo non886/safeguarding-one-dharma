@@ -1,66 +1,62 @@
 # 己所不欲，勿勸他人：《無字寶篋經》的菩薩戒總持原則與 AI 安全
-# "What You Yourself Do Not Desire, Do Not Urge Upon Others": The Bodhisattvas' Master Principle of Śīla in the *Wuzi Baoqie Jing* and Its Bearing on AI Safety
 
-> 分析《佛說無字寶篋經》（T17, no. 828，梵文 *Āryānakṣarakaraṇḍakavairocanagarbha-nāma-mahāyānasūtra*，藏譯 Toh 259）「己所不欲，勿勸他人」一段，探討其作為 AI 安全（AI alignment）價值層參考的可能性與局限[cite: 3]。
->
-> An analysis of the "one dharma" passage in the *Fo shuo Wuzi Baoqie Jing* 佛說無字寶篋經 (T17 no. 828 / Toh 259) and its implications, possibilities, and limitations for AI safety and alignment[cite: 3].
+*Do Not Urge Others Toward What You Yourself Do Not Desire: A Principle Encompassing the Bodhisattva Precepts in the Wuzi Baoqie Jing and Its Bearing on AI Safety*
 
----
+作者 / Author: **non886**  
+原文日期 / Original date: 2026-09-22  
+文件修訂日期 / Documentation revision: 2026-12-15
 
-## Contents / 目錄
+## 版本狀態 / Version status
 
-- [完整分析（中文正文）](essay.md) — Full Analysis (Chinese)[cite: 3]
-- [Full Analysis (English)](essay-en.md) — 英文版完整分析[cite: 3]
-- [授權條款 / License](https://github.com/non886/wuzi-baoqie-jing-ai-safety/blob/main/LICENSE.md)
+本套文件為 v1.4 發布準備候選稿，尚非正式發布版。中文正文為 v1.4-rc4.1，英文候選稿為 v1.4-rc4.1-en-draft3，術語表為 draft 0.5-public-candidate。英文選譯仍待作者核定；第三方資料依各自適用條件使用，詳見授權說明。
 
----
+This candidate set prepares v1.4 for release. The Chinese text is v1.4-rc4.1, the English candidate is v1.4-rc4.1-en-draft3, and the glossary is draft 0.5-public-candidate. Translation choices remain subject to author approval; third-party materials are governed by their applicable terms. This is not a final release.
 
-## Abstract / 摘要
+## 目錄 / Contents
 
-### 中文摘要
-佛陀在《無字寶篋經》中不列具體戒條，而是給出菩薩「日夜防護」的一條總持原則：「己所不欲，勿勸他人」，並從「自愛推及他愛」與「眾生皆為樂求」兩層推導證成，宣稱持此一法即護持如來一切戒藏[cite: 3]。本文結合 DILA 經錄與 84000（Toh 259）最新文獻考據（包含大英圖書館藏 Or.15010 梵文殘片資訊），提出以下論證：
+- [中文正文 / Chinese essay](essay.md)
+- [英文正文 / English essay](essay-en.md)
+- [佛學術語梵漢英對照 / Glossary](GLOSSARY.md)
+- [修訂紀錄 / Changelog](CHANGELOG.md)
+- [授權範圍 / License](LICENSE.md)
+- [CBETA 資料使用說明 / CBETA notice](CBETA-NOTICE.md)
 
-1. **機制導向**：此原則是黃金法則式的互惠倫理，其價值在於生成規範的機制，而非靜態規範清單[cite: 3]；
-2. **三層對應**：平行經文《大乘遍照光明藏無字法門經》（T829）將其擴展為對應「十善業道」的十項，涵蓋身、口、意三層——結構上類似一張行為、語言、動機三層的 AI 風險清單[cite: 3]；
-3. **對 AI 安全的啟示**：以可推廣的深層原則取代無窮的列舉式禁令（對應 Value Learning 與 Constitutional AI 憲法 AI 思路）[cite: 3]；
-4. **局限性**：AI 無「己」故原則必須轉譯為「人類所不欲承受者，勿使施加於人」；偏好歧異需鎖定共通底線；能力規模與治理問題非倫理原則所能涵蓋[cite: 3]。
+## 研究簡介
 
-### English Abstract
-In the *Fo shuo Wuzi Baoqie Jing* (T17 no. 828; Toh 259; Sanskrit: *Āryānakṣarakaraṇḍakavairocanagarbha-nāma-mahāyānasūtra*), the Buddha delivers a single master principle guarded day and night by bodhisattvas: *"what you yourself do not desire, do not urge upon others."*[cite: 2, 3] Incorporating philological research from DILA and 84000 (including surviving Sanskrit fragments in British Library Or.15010), this essay examines its application to contemporary AI safety[cite: 3]:
+本文以元魏菩提流支譯《無字寶篋經》（T0828）為主，參照地婆訶羅所譯 T0829、再譯 T0830，以及藏譯 Toh 259（據84000英譯），考察菩薩應日夜防護之一法：「己所不欲，勿勸他人」。經文明示護持此法即護持如來一切戒藏。本文以「菩薩戒總持原則」指稱此一原則的涵攝意義；此為研究用語，不是將經文認定為陀羅尼。
 
-1. **Mechanism over list**: Its primary value lies in being an inner mechanism that generates norms rather than a static list of prohibitions[cite: 3].
-2. **Three-layer structure**: The parallel text (T829) maps the principle onto the ten wholesome actions across physical, verbal, and mental domains, functioning as a three-layer AI risk map[cite: 3].
-3. **Implications for AI alignment**: It suggests moving from endless enumerative blocklists toward generalizable deep value learning and Constitutional AI (CAI)[cite: 3].
-4. **Limitations**: Since AI lacks a "self", it must be translated into "what humans do not wish to endure, do not cause AI systems to impose upon them."[cite: 3] Systemic capability scaling and governance fall outside the scope of a single ethical principle[cite: 3].
+研究區分佛陀教說、義理詮釋與現代技術假說，參照《瑜伽師地論》關於無上正等菩提、二障及三智的說明，並考察高階原則指導及衍生具體安全規範、對未逐一列舉情境的泛化，以及長篇對話與多階段任務的持續防護。
 
----
+三種漢譯與藏譯相應段落共同明列生命、財物及妻室三項例證。T0830 另有七項例證，其形成原因待考，不作核心論據。本文不另立十善業道或三聚淨戒的 AI 對應體系。
 
-## Textual & Philological References / 經文與文獻考證
+本文未證實單一原則足以推導全部規範或保證 AI 安全，亦不預設 AI 具有有情識、自愛或倫理意願。原有經文表述不被另一項現代倫理命題所取代。AI 技術實驗的結果不是判定佛陀教說真偽的依據。
 
-* **Sanskrit Title / 梵文題名**: *Āryānakṣarakaraṇḍakavairocanagarbha-nāma-mahāyānasūtra* (*Anakṣarakaraṇḍakavairocanagarbha*)
-* **Tibetan Translation / 藏譯本**: Toh 259 (Kangyur / 甘珠爾): `འཕགས་པ་ཡི་གེ་མེད་པའི་ཟ་མ་ཏོག་རྣམ་པར་སྣང་མཛད་ཀྱི་སྙིང་པོ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།`
-* **Sanskrit Manuscript Status / 梵文寫本現況**: No complete Sanskrit text survives. A Sanskrit manuscript fragment corresponding to Toh 259 (folios 263b.2–264a.3) is preserved in the British Library (Stein collection, Or.15010). / 目前尚無完整梵文寫本，但在大英圖書館藏斯坦因梵文寫本（Or.15010，原混編於《金剛經》寫本中）發現一葉零碎殘片，精確對應本經末段。
+## Research overview
 
----
+This study takes the *Wuzi Baoqie Jing* (T0828), translated by Bodhiruci, as its primary text and compares T0829, T0830, and the corresponding Tibetan passage in Toh 259 through the 84000 English translation. It examines the one dharma that bodhisattvas should safeguard day and night and the sūtra's statement that upholding it amounts to upholding the entire treasury of the Tathāgata's precepts. The phrase “a principle encompassing the bodhisattva precepts” is a research term, not an identification of the one dharma with dhāraṇī.
 
-## Keywords / 關鍵字
+Drawing on the doctrinal background of unsurpassed perfect awakening, the two hindrances, and the three kinds of knowledge in the *Yogācārabhūmi*, the study distinguishes scriptural teachings, doctrinal interpretation, and technical hypotheses. It investigates whether higher-level principles can guide and give rise to concrete safety norms, generalize to scenarios not individually enumerated in the study, and support continuous safeguarding in extended conversations and multistage tasks.
 
-AI safety / AI alignment / Value Learning / Constitutional AI / Golden Rule / Wuzi Baoqie Jing / Ten Wholesome Actions / Buddhist Ethics / Toh 259 / Or.15010
-AI 安全 / AI 對齊 / 價值對齊 / 憲法 AI / 黃金法則 / 無字寶篋經 / 十善業 / 佛教倫理 / 梵文殘片[cite: 3]
+The four corresponding translations share three examples concerning life, property, and one's wife. The seven additional examples in T0830 are not core evidence because their textual history remains unresolved. The study neither presupposes AI sentience or ethical volition nor establishes that one principle can formally derive all rules or guarantee safety. Technical evaluations do not determine the truth of the Buddha's teachings.
 
----
+## 文獻 / Sources
 
-## Disclaimer / 聲明
+| Text | Reference |
+|---|---|
+| 無字寶篋經 | [T0828](https://cbetaonline.dila.edu.tw/T0828), T17, p. 871c1–15 |
+| 大乘離文字普光明藏經 | [T0829](https://cbetaonline.dila.edu.tw/T0829), T17, p. 873b2–12 |
+| 大乘遍照光明藏無字法門經 | [T0830](https://cbetaonline.dila.edu.tw/T0830), T17, pp. 874c29–875a17 |
+| Tibetan parallel / 藏譯 | [Toh 259](https://84000.co/translation/toh259), §§1.15–1.16, n.41; Bhikṣuṇī Thubten Damcho and team (2023) |
+| 瑜伽師地論 | [T1579, 卷38](https://deerpark.app/cbeta/T1579/38); [卷50](https://deerpark.app/cbeta/T1579/50) |
 
-- **Interpretive Mappings / 詮釋性映射**：
-  本文中 AI 安全相關的對應與類比為作者的詮釋性映射，非經文本身的宣稱[cite: 3]。
-  The correspondences to AI safety are the author's interpretive claims, not assertions made by the sūtra itself[cite: 2, 3].
+完整引註及文獻限制見正文。未直接查閱的梵文殘片研究、比較研究及未核定印本頁碼不作直接證據。 / See the essays for full references and limitations. Studies not directly consulted and unverified print pagination are not treated as independently established evidence.
 
----
+## 授權及引用 / License and citation
 
-## Citation Format / 引用格式
+作者原創論述採 CC BY 4.0；第三方資料與其工作譯文不在此授權範圍。含第三方資料的整份檔案並非一律可依 CC BY 4.0 利用。詳見 [LICENSE.md](LICENSE.md)。
 
-作者（non886）。〈己所不欲，勿勸他人：《無字寶篋經》的菩薩戒總持原則與 AI 安全〉。GitHub repository[cite: 3].
-Author (non886). *"What You Yourself Do Not Desire, Do Not Urge Upon Others": The Bodhisattvas' Master Principle of Śīla in the Wuzi Baoqie Jing and Its Bearing on AI Safety*. GitHub repository.
+The author's original discussion is licensed under CC BY 4.0, excluding third-party materials and working translations of third-party passages. See [LICENSE.md](LICENSE.md). The research archive containing fuller modern-source quotations is separate from the public release.
 
-`URL: https://github.com/non886/wuzi-baoqie-jing-ai-safety/` [cite: 3]
+建議引用 / Suggested citation: non886 (2026). 本文題名 / Title above. Cite the actual file version and commit or release identifier consulted. [Repository](https://github.com/non886/wuzi-baoqie-jing-ai-safety).
+
+本研究使用生成式 AI 輔助整理、文獻搜尋及審查，仍須由作者確認。 / Generative AI assisted organization, literature searches, translation and review; author confirmation remains necessary.
