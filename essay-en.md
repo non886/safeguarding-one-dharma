@@ -20,7 +20,7 @@ tags: [AI Safety, Value Learning, Constitutional AI, Buddhist Ethics]
 **Version:** v1.4-rc4.1-en-draft3 (English candidate draft, pending author approval)  
 **License:** The author's original discussion is licensed under CC BY 4.0 (see [LICENSE](LICENSE.md)); third-party materials are excluded.  
 **Publication status:** Candidate for public release, subject to author approval. Modern sources for which permission to reproduce full passages has not been confirmed are summarized and cited; full quotations are retained separately in the research archive.  
-**Translation note:** This English draft follows the Chinese [essay.md](essay.md), v1.4-rc4. English renderings of Chinese canonical passages are working translations prepared for this study, not quotations from existing English translations. The English terms follow the accompanying glossary, subject to author approval. Draft 2 includes a bilingual editorial review; added comparative notes are identified as such.
+**Translation note:** This English draft follows the Chinese [essay.md](essay.md), v1.4-rc4.1. English renderings of Chinese canonical passages are working translations prepared for this study, not quotations from existing English translations. The English terms follow the accompanying glossary, subject to author approval. Draft 3 includes a bilingual editorial review; added comparative notes are identified as such.
 
 ## Abstract
 
