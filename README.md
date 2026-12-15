@@ -1,4 +1,10 @@
-# 己所不欲，勿勸他人：《無字寶篋經》的菩薩戒總持原則與 AI 安全
+# 一法常護（Safeguarding One Dharma）
+
+> 世尊！何者是一法，而諸菩薩日夜防護？
+>
+> ——《無字寶篋經》卷1（CBETA 2026.R3, T17, no. 828, p. 871c2-3）
+
+## 己所不欲，勿勸他人：《無字寶篋經》的菩薩戒總持原則與 AI 安全
 
 *Do Not Urge Others Toward What You Yourself Do Not Desire: A Principle Encompassing the Bodhisattva Precepts in the Wuzi Baoqie Jing and Its Bearing on AI Safety*
 
@@ -57,6 +63,6 @@ The four corresponding translations share three examples concerning life, proper
 
 The author's original discussion is licensed under CC BY 4.0, excluding third-party materials and working translations of third-party passages. See [LICENSE.md](LICENSE.md). The research archive containing fuller modern-source quotations is separate from the public release.
 
-建議引用 / Suggested citation: non886 (2026). 本文題名 / Title above. Cite the actual file version and commit or release identifier consulted. [Repository](https://github.com/non886/wuzi-baoqie-jing-ai-safety).
+建議引用 / Suggested citation: non886 (2026). 本文題名 / Title above. Cite the actual file version and commit or release identifier consulted. [Repository](https://github.com/non886/safeguarding-one-dharma).
 
 本研究使用生成式 AI 輔助整理、文獻搜尋及審查，仍須由作者確認。 / Generative AI assisted organization, literature searches, translation and review; author confirmation remains necessary.
