@@ -1,5 +1,5 @@
 ---
-title: "己所不欲，勿勸他人：《無字寶篋經》的菩薩戒總持原則與 AI 安全"
+title: "一法常護——己所不欲，勿勸他人：《無字寶篋經》的菩薩戒總持原則與 AI 安全"
 author: "non886"
 date: "2026-09-22"
 revision_date: "2026-12-15"
@@ -10,7 +10,9 @@ publication_status: "中文公開候選稿；待作者確認發布"
 tags: ["AI Safety", "Value Learning", "Constitutional AI", "Buddhist Ethics"]
 ---
 
-# 己所不欲，勿勸他人：《無字寶篋經》的菩薩戒總持原則與 AI 安全
+# 一法常護
+
+## 己所不欲，勿勸他人：《無字寶篋經》的菩薩戒總持原則與 AI 安全
 
 **作者**：non886  
 **原文日期**：2026-09-22  
